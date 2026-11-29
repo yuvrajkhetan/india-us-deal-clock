@@ -22,6 +22,7 @@ import http.server
 import pathlib
 import re
 import json
+import os
 import threading
 
 from playwright.sync_api import TimeoutError as PlaywrightTimeout
@@ -33,6 +34,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://yuvrajkhetan.github.io/india-us-deal-clock/"
 INDEX = ROOT / "index.html"
 IMAGE = ROOT / "og.png"
+# A preinstalled Chromium to use instead of the browser build the Python Playwright package expects.
+# Claude's cloud containers have one here; set CHROMIUM_PATH to point elsewhere. If the path does not
+# exist, Playwright's own browser is used as normal.
+CHROMIUM = os.environ.get("CHROMIUM_PATH", "/opt/pw-browsers/chromium")
 BAKE_IDS = ["asof", "watch", "headline", "odds", "deltas", "midnight",
             "inputs", "tip", "events", "factors", "methodTable", "scale"]
 
@@ -81,12 +86,18 @@ def open_page(browser, url, viewport, ready):
     return page
 
 
+def launch(playwright):
+    if os.path.exists(CHROMIUM):
+        return playwright.chromium.launch(executable_path=CHROMIUM)
+    return playwright.chromium.launch()
+
+
 def render():
     server = serve()
     base = f"http://127.0.0.1:{server.server_port}/index.html"
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch()
+            browser = launch(p)
             page = open_page(browser, base + "#og", {"width": 1200, "height": 630}, "#ogcard")
             page.evaluate("document.fonts.ready.then(() => true)")
             page.wait_for_timeout(300)
