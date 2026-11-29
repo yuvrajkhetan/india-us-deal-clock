@@ -4,8 +4,16 @@ A Doomsday-Clock-style estimate of how close India and the US are to signing the
 
 Live page: https://yuvrajkhetan.github.io/india-us-deal-clock/
 
-All figures are computed in the browser from the JSON data block in `index.html`. The data is refreshed daily with new dated, sourced inputs; the update follows [UPDATING.md](UPDATING.md).
+All figures are computed in the browser from the data in `data/model.json`, which the build copies into `index.html`. The data is refreshed daily with new dated, sourced inputs; the update follows [UPDATING.md](UPDATING.md).
+
+## Building
+
+```bash
+python3 scripts/check_data.py
+```
+
+checks `data/model.json` (valid fields and dates, date order, allowed scores and severities, https links, no em dashes) and lists every problem it finds.
 
 ## Link preview
 
-`og.png`, the share tags and the pre-rendered page content in `index.html` (so crawlers that skip JavaScript still see the readings) are regenerated from the page's own data by `python3 scripts/build_share.py` (needs Playwright). Fonts in `scripts/fonts` are used under the SIL Open Font License.
+`python3 scripts/build_share.py` (needs Playwright) runs the same checks, copies `data/model.json` into `index.html`, and regenerates `og.png`, the share tags and the pre-rendered page content (so crawlers that skip JavaScript still see the readings). It stops with the page's own error if the page's script fails. Fonts in `fonts/` are used under the SIL Open Font License.

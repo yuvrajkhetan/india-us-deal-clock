@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Regenerate the link-preview image and dated metadata from index.html's data.
+"""Put data/model.json on the page, then regenerate the link-preview image and dated metadata.
 
-Run from anywhere after updating the data block in index.html:
+Run from anywhere after updating data/model.json:
     python3 scripts/build_share.py
 
-It serves the site locally, opens index.html#og in headless Chromium,
+It first checks data/model.json (see scripts/check_data.py) and stops if
+anything is wrong. It then copies the data into index.html's
+<script type="application/json" id="model"> block, serves the site locally, opens index.html#og in headless Chromium,
 screenshots the 1200x630 share card to og.png, then rewrites the share tags
 (between <!-- share:start --> and <!-- share:end -->), the structured-data
 dateModified, and sitemap.xml with the current reading and date.
@@ -19,9 +21,13 @@ import html
 import http.server
 import pathlib
 import re
+import json
 import threading
 
+from playwright.sync_api import TimeoutError as PlaywrightTimeout
 from playwright.sync_api import sync_playwright
+
+import check_data
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://yuvrajkhetan.github.io/india-us-deal-clock/"
@@ -43,24 +49,55 @@ def serve():
     return server
 
 
+def inline_model(model):
+    """Copy the model into index.html's JSON block, which the page's script reads.
+
+    Every "<" is written as \\u003c (it can only occur inside JSON strings), so no
+    text in the data can end the <script> element early.
+    """
+    body = json.dumps(model, indent=1, ensure_ascii=False).replace("<", "\\u003c")
+    text = INDEX.read_text(encoding="utf-8")
+    text, n = re.subn(r'(<script type="application/json" id="model">\n).*?(\n</script>)',
+                      lambda mo: mo.group(1) + body + mo.group(2), text, flags=re.S)
+    if n != 1:
+        raise SystemExit('<script type="application/json" id="model"> block not found in index.html')
+    INDEX.write_text(text, encoding="utf-8")
+
+
+def open_page(browser, url, viewport, ready):
+    """Open a page and wait for it to render, stopping with the page's own error if its script fails."""
+    page = browser.new_page(viewport=viewport)
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+    page.goto(url)  # waits for the load event, by which time the page's script has run
+    if not errors:
+        try:
+            page.wait_for_selector(ready, timeout=15000)
+        except PlaywrightTimeout:
+            errors.append(f"timed out waiting for {ready}")
+    if errors:
+        raise SystemExit(f"The page failed to render ({url}):\n  " + "\n  ".join(errors))
+    return page
+
+
 def render():
     server = serve()
-    with sync_playwright() as p:
-        browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": 1200, "height": 630})
-        page.goto(f"http://127.0.0.1:{server.server_port}/index.html#og")
-        page.wait_for_selector("#ogcard")
-        page.evaluate("document.fonts.ready.then(() => true)")
-        page.wait_for_timeout(300)
-        share = page.evaluate("window.__share")
-        page.screenshot(path=str(IMAGE), clip={"x": 0, "y": 0, "width": 1200, "height": 630})
-        page = browser.new_page(viewport={"width": 1280, "height": 900})
-        page.goto(f"http://127.0.0.1:{server.server_port}/index.html")
-        page.wait_for_selector("#events li")
-        baked = page.evaluate("""ids => Object.fromEntries(ids.map(id => [id, document.getElementById(id).innerHTML]))""", BAKE_IDS)
-        baked["watch:label"] = page.get_attribute("#watch", "aria-label")
-        browser.close()
-    server.shutdown()
+    base = f"http://127.0.0.1:{server.server_port}/index.html"
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            page = open_page(browser, base + "#og", {"width": 1200, "height": 630}, "#ogcard")
+            page.evaluate("document.fonts.ready.then(() => true)")
+            page.wait_for_timeout(300)
+            share = page.evaluate("window.__share")
+            page.screenshot(path=str(IMAGE), clip={"x": 0, "y": 0, "width": 1200, "height": 630})
+            page = open_page(browser, base, {"width": 1280, "height": 900}, "#events li")
+            baked = page.evaluate("""ids => Object.fromEntries(ids.map(id => [id, document.getElementById(id).innerHTML]))""", BAKE_IDS)
+            baked["watch:label"] = page.get_attribute("#watch", "aria-label")
+            browser.close()
+    finally:
+        server.shutdown()
     return share, baked
 
 
@@ -122,6 +159,13 @@ def write_tags(share, baked):
 
 
 if __name__ == "__main__":
+    model, problems = check_data.load()
+    if problems:
+        print(f"Not building: {len(problems)} problem(s) in data/model.json:")
+        for problem in problems:
+            print(f"  - {problem}")
+        raise SystemExit(1)
+    inline_model(model)
     share, baked = render()
     title, desc = write_tags(share, baked)
     print(f"og.png updated: {title}\n{desc}")
