@@ -1,0 +1,704 @@
+{
+ "asOf": "2026-11-29",
+ "start": "2025-02-13",
+ "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
+ "signed": null,
+ "weights": {
+  "progress": 50,
+  "obstacles": 30,
+  "intent": 20
+ },
+ "calibration": {
+  "midpoint": 70,
+  "scale": 6,
+  "windowDays": 90
+ },
+ "stages": [
+  {
+   "date": "2025-02-13",
+   "score": 10,
+   "label": "Talks launched",
+   "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
+  },
+  {
+   "date": "2025-04-21",
+   "score": 20,
+   "label": "Terms of reference finalised",
+   "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/april/ambassador-greer-issues-statement-trade-negotiation-progress-india"
+  },
+  {
+   "date": "2025-04-25",
+   "score": 30,
+   "label": "Negotiating rounds under way",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2125141&reg=48&lang=2"
+  },
+  {
+   "date": "2026-02-02",
+   "score": 60,
+   "label": "Framework agreed",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222399&reg=3&lang=1"
+  },
+  {
+   "date": "2026-04-20",
+   "score": 75,
+   "label": "Text almost final (officials)",
+   "src": "https://aninews.in/news/business/first-tranche-of-trade-deal-with-us-almost-finalised-trying-to-work-out-mechanism-for-india-getting-preferential-market-access-piyush-goyal20260420212852/"
+  },
+  {
+   "date": "2026-10-15",
+   "score": 85,
+   "label": "Text finalised, in legal drafting",
+   "src": "https://www.business-standard.com/world-news/first-tranche-of-india-us-deal-close-to-conclusion-says-piyush-goyal-126101501286_1.html"
+  }
+ ],
+ "blockers": [
+  {
+   "name": "Market-access gaps: agriculture, dairy, non-tariff barriers",
+   "short": "Market-access gaps on agriculture, dairy and non-tariff barriers",
+   "severity": 15,
+   "start": "2025-02-13",
+   "end": null,
+   "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
+  },
+  {
+   "name": "Policy uncertainty: US reciprocal tariffs threatened",
+   "short": "Threatened US reciprocal tariffs",
+   "severity": 5,
+   "start": "2025-02-13",
+   "end": "2025-04-02",
+   "src": "https://www.whitehouse.gov/releases/2025/02/reciprocal-trade-and-tariffs/"
+  },
+  {
+   "name": "Dated threat: 26% US tariff paused to rolling deadlines",
+   "short": "26% US tariff paused to rolling deadlines",
+   "severity": 25,
+   "start": "2025-04-02",
+   "end": "2025-08-01",
+   "src": "https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/"
+  },
+  {
+   "name": "Policy uncertainty: legality of US tariffs before the courts",
+   "short": "Legality of US tariffs before the courts",
+   "severity": 15,
+   "start": "2025-08-01",
+   "end": "2026-02-20",
+   "src": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf"
+  },
+  {
+   "name": "Extra 25% Russian-oil penalty tariff",
+   "short": "Extra 25% Russian-oil penalty tariff",
+   "severity": 25,
+   "start": "2025-08-06",
+   "end": "2026-02-06",
+   "src": "https://www.whitehouse.gov/presidential-actions/2026/02/modifying-duties-to-address-threats-to-the-united-states-by-the-government-of-the-russian-federation-04b2/"
+  },
+  {
+   "name": "US suspends trade talks",
+   "short": "US suspends trade talks",
+   "severity": 40,
+   "start": "2025-08-07",
+   "end": "2025-09-16",
+   "src": "https://www.business-standard.com/world-news/trump-tariffs-dispute-us-trade-india-imports-125080800105_1.html"
+  },
+  {
+   "name": "Policy uncertainty: US tariffs struck down, temporary stopgap in place",
+   "short": "Temporary US tariff stopgap after the court ruling",
+   "severity": 25,
+   "start": "2026-02-20",
+   "end": "2026-07-24",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-president-donald-j-trump-imposes-a-temporary-import-duty-to-address-fundamental-international-payment-problems/"
+  },
+  {
+   "name": "Policy uncertainty: US Section 301 overcapacity findings pending",
+   "short": "Pending Section 301 overcapacity findings",
+   "severity": 15,
+   "start": "2026-07-24",
+   "end": "2026-11-25",
+   "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/march/ustr-initiates-section-301-investigations-relating-structural-excess-capacity-and-production"
+  },
+  {
+   "name": "Russian oil purchases back in dispute",
+   "short": "Russian oil purchases back in dispute",
+   "severity": 15,
+   "start": "2026-08-07",
+   "end": null,
+   "src": "https://theprint.in/world/us-senate-passes-russia-sanctions-bill-that-seeks-100-tariffs-on-india-four-others/3009082/"
+  },
+  {
+   "name": "Graham Act: up to 100% tariff threat (18 Oct deadline)",
+   "short": "Graham Act threat of tariffs up to 100%",
+   "severity": 25,
+   "start": "2026-09-18",
+   "end": "2026-10-16",
+   "src": "https://www.govinfo.gov/app/details/PLAW-119publ111"
+  },
+  {
+   "name": "Visa friction: Indian IT firms suspended from PERM",
+   "short": "Visa friction over Indian IT firms suspended from PERM",
+   "severity": 5,
+   "start": "2026-10-08",
+   "end": null,
+   "src": "https://www.business-standard.com/world-news/us-suspends-8-it-firms-from-permanent-labour-certification-programme-126100801495_1.html"
+  },
+  {
+   "name": "Dated threat: proposed 25% Section 301 overcapacity tariff (17% with a deal)",
+   "short": "Proposed 25% Section 301 overcapacity tariff",
+   "severity": 25,
+   "start": "2026-11-25",
+   "end": null,
+   "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+  }
+ ],
+ "engagements": [
+  {
+   "date": "2025-02-13",
+   "label": "Modi-Trump meeting, Washington",
+   "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
+  },
+  {
+   "date": "2025-03-06",
+   "label": "Goyal meets Lutnick and Greer, Washington",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116613&reg=3&lang=2"
+  },
+  {
+   "date": "2025-04-21",
+   "label": "Terms of reference announced, US Vice President in Delhi",
+   "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/april/ambassador-greer-issues-statement-trade-negotiation-progress-india"
+  },
+  {
+   "date": "2025-04-25",
+   "label": "Negotiating round, Washington",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2125141&reg=48&lang=2"
+  },
+  {
+   "date": "2025-05-20",
+   "label": "Goyal and chief negotiator in Washington",
+   "src": "https://www.newsonair.gov.in/us-cunterpart-discuss-interim-trade-deal-union-minister-piyush-goyal/"
+  },
+  {
+   "date": "2025-07-18",
+   "label": "Negotiating round, Washington",
+   "src": "https://eparlib.sansad.in/bitstream/123456789/2995561/1/AU3815_MjgDN6.pdf"
+  },
+  {
+   "date": "2025-09-16",
+   "label": "US chief negotiator in New Delhi",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167317"
+  },
+  {
+   "date": "2025-09-22",
+   "label": "Goyal meets Greer, New York",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171675&reg=3&lang=2"
+  },
+  {
+   "date": "2025-12-11",
+   "label": "Modi-Trump call",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202624&reg=3&lang=2"
+  },
+  {
+   "date": "2026-02-02",
+   "label": "Modi-Trump call",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222399&reg=3&lang=1"
+  },
+  {
+   "date": "2026-04-23",
+   "label": "Chief negotiators' round, Washington",
+   "src": "https://www.newsonair.gov.in/indian-delegation-visited-washington-d-c-for-discussions-on-bilateral-trade-agreement-between-india-us/"
+  },
+  {
+   "date": "2026-06-04",
+   "label": "Negotiating round, New Delhi",
+   "src": "https://newsonair.gov.in/ustr-delegation-concludes-four-day-india-visit-advances-talks-on-bilateral-trade-agreement/"
+  },
+  {
+   "date": "2026-06-17",
+   "label": "Modi-Trump meeting at G7",
+   "src": "https://www.pmindia.gov.in/en/news_updates/pm-meets-president-of-the-united-states-of-america-on-the-sidelines-of-the-g7-summit-in-evian/"
+  },
+  {
+   "date": "2026-06-24",
+   "label": "Greer-Goyal talks, New Delhi",
+   "src": "https://newsonair.gov.in/ambassador-jamieson-greer-leads-u-s-delegation-to-india-for-bilateral-trade-agreement-talks/"
+  },
+  {
+   "date": "2026-09-30",
+   "label": "Modi-Trump call",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2317267&reg=3&lang=1"
+  },
+  {
+   "date": "2026-10-01",
+   "label": "Goyal-Greer meeting, Milwaukee",
+   "src": "https://newsonair.gov.in/union-minister-piyush-goyal-meets-us-trade-representative-jamieson-greer-as-part-of-indian-efforts-us-to-reach-mutually-beneficial-trade-agreement/"
+  },
+  {
+   "date": "2026-10-20",
+   "label": "Rubio-Jaishankar meeting, Mumbai",
+   "src": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/secretary-rubios-meeting-with-indian-external-affairs-minister-jaishankar-5"
+  }
+ ],
+ "targets": [
+  {
+   "set": "2025-02-13",
+   "due": "2025-11-30",
+   "label": "First tranche by fall 2025",
+   "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
+  },
+  {
+   "set": "2025-11-28",
+   "due": "2025-12-31",
+   "label": "First tranche within 2025",
+   "src": "https://www.business-standard.com/economy/news/framework-trade-deal-with-us-likely-by-year-end-commerce-secretary-125112801045_1.html"
+  },
+  {
+   "set": "2026-02-05",
+   "due": "2026-03-15",
+   "label": "Signing by mid-March 2026",
+   "src": "https://www.business-standard.com/economy/news/india-us-to-sign-first-tranche-of-formal-trade-agreement-by-mid-march-126020500754_1.html"
+  },
+  {
+   "set": "2026-06-05",
+   "due": "2026-07-15",
+   "label": "First tranche by mid-July 2026",
+   "src": "https://news.bgov.com/international-trade/india-us-may-execute-interim-trade-pact-by-july-minister-says"
+  }
+ ],
+ "signals": [
+  {
+   "date": "2025-02-13",
+   "who": "Modi and Trump",
+   "score": 1,
+   "text": "Launch the BTA; aim for a first tranche by fall 2025",
+   "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
+  },
+  {
+   "date": "2025-04-29",
+   "who": "Commerce Ministry",
+   "score": 1,
+   "text": "Washington round 'fruitful'; early wins discussed",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2125141&reg=48&lang=2"
+  },
+  {
+   "date": "2025-06-27",
+   "who": "Trump",
+   "score": 1,
+   "text": "Hints a 'very big' trade deal with India is coming",
+   "src": "https://newsonair.gov.in/us-president-donald-trump-hints-at-signing-very-big-trade-deal-with-india-soon/"
+  },
+  {
+   "date": "2025-07-04",
+   "who": "Goyal",
+   "score": -1,
+   "text": "India won't sign to a deadline; national interest first",
+   "src": "https://www.newsonair.gov.in/india-negotiates-trade-deals-on-its-own-terms-will-accept-only-when-it-is-in-national-interest-union-minister-piyush-goyal"
+  },
+  {
+   "date": "2025-08-06",
+   "who": "MEA (Government of India)",
+   "score": -1,
+   "text": "Calls the extra 25% tariff 'extremely unfortunate'",
+   "src": "https://www.business-standard.com/economy/news/extremely-unfortunate-unfair-unjustified-and-unreasonable-125080601989_1.html"
+  },
+  {
+   "date": "2025-08-07",
+   "who": "Trump",
+   "score": -2,
+   "text": "No trade talks with India 'until we get it resolved'",
+   "src": "https://www.business-standard.com/world-news/trump-tariffs-dispute-us-trade-india-imports-125080800105_1.html"
+  },
+  {
+   "date": "2025-09-10",
+   "who": "Trump and Modi",
+   "score": 1,
+   "text": "Both express confidence talks will conclude early",
+   "src": "https://www.business-standard.com/economy/news/india-us-trade-deal-talks-modi-trump-tariffs-russian-oil-125091000144_1.html"
+  },
+  {
+   "date": "2025-09-16",
+   "who": "Commerce Ministry",
+   "score": 1,
+   "text": "Delhi talks 'positive and forward-looking'",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167317"
+  },
+  {
+   "date": "2025-10-19",
+   "who": "Trump",
+   "score": -1,
+   "text": "Warns of 'massive' tariffs unless India curbs Russian oil",
+   "src": "https://www.business-standard.com/economy/news/donald-trump-india-buy-russia-oil-pm-modi-trade-tariffs-125102000094_1.html"
+  },
+  {
+   "date": "2025-10-22",
+   "who": "Trump",
+   "score": 1,
+   "text": "India \"told me they are going to stop... it's a process\"",
+   "src": "https://www.business-standard.com/economy/news/trump-india-russian-oil-imports-ukraine-war-modi-talks-us-sanctions-125102300106_1.html"
+  },
+  {
+   "date": "2025-11-14",
+   "who": "Senior US official",
+   "score": 1,
+   "text": "Deal possible before year-end",
+   "src": "https://www.newsonair.gov.in/us-signals-progress-in-trade-talks-with-india-deal-possible-this-year"
+  },
+  {
+   "date": "2025-11-28",
+   "who": "Commerce Secretary",
+   "score": 1,
+   "text": "Hopes to sign the first tranche within 2025",
+   "src": "https://www.business-standard.com/economy/news/framework-trade-deal-with-us-likely-by-year-end-commerce-secretary-125112801045_1.html"
+  },
+  {
+   "date": "2025-12-11",
+   "who": "Modi",
+   "score": 1,
+   "text": "'Warm and engaging' call with Trump",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202624&reg=3&lang=2"
+  },
+  {
+   "date": "2026-02-02",
+   "who": "Trump",
+   "score": 2,
+   "text": "Announces a deal: US tariff on India cut to 18%",
+   "src": "https://www.business-standard.com/india-news/india-us-agree-to-a-trade-deal-reciprocal-tariff-reduced-to-18-126020201525_1.html"
+  },
+  {
+   "date": "2026-02-05",
+   "who": "Goyal",
+   "score": 2,
+   "text": "\"We aim to sign the formal agreement by mid-March\"",
+   "src": "https://www.business-standard.com/economy/news/india-us-to-sign-first-tranche-of-formal-trade-agreement-by-mid-march-126020500754_1.html"
+  },
+  {
+   "date": "2026-02-06",
+   "who": "Joint statement",
+   "score": 2,
+   "text": "Framework for an interim agreement published",
+   "src": "https://www.whitehouse.gov/briefings-statements/2026/02/united-states-india-joint-statement/"
+  },
+  {
+   "date": "2026-02-22",
+   "who": "Both governments",
+   "score": -1,
+   "text": "Chief negotiators' meeting postponed after court ruling",
+   "src": "https://www.bloomberg.com/news/articles/2026-02-22/india-postpones-us-trip-to-finalize-trade-pact-on-tariff-ruling"
+  },
+  {
+   "date": "2026-03-16",
+   "who": "Commerce Secretary",
+   "score": -1,
+   "text": "Signing only when US sets its 'new architecture of tariffs globally'",
+   "src": "https://www.business-standard.com/economy/news/india-us-trade-deal-tariff-reset-rajesh-agrawal-commerce-secretary-126031600808_1.html"
+  },
+  {
+   "date": "2026-04-20",
+   "who": "Goyal",
+   "score": 2,
+   "text": "First tranche 'almost finalised'",
+   "src": "https://aninews.in/news/business/first-tranche-of-trade-deal-with-us-almost-finalised-trying-to-work-out-mechanism-for-india-getting-preferential-market-access-piyush-goyal20260420212852/"
+  },
+  {
+   "date": "2026-04-23",
+   "who": "Commerce Ministry",
+   "score": 1,
+   "text": "Washington talks 'constructive and forward-looking'",
+   "src": "https://www.newsonair.gov.in/indian-delegation-visited-washington-d-c-for-discussions-on-bilateral-trade-agreement-between-india-us/"
+  },
+  {
+   "date": "2026-05-05",
+   "who": "Landau (US Deputy Secretary of State)",
+   "score": 2,
+   "text": "'Very, very close'; need to get over 'that last hurdle'",
+   "src": "https://www.theweek.in/wire-updates/business/2026/05/06/india-us-very-close-to-trade-deal-need-to-get-over-last-hurdle-landau.html"
+  },
+  {
+   "date": "2026-06-05",
+   "who": "Goyal",
+   "score": 2,
+   "text": "First tranche likely by mid-July",
+   "src": "https://news.bgov.com/international-trade/india-us-may-execute-interim-trade-pact-by-july-minister-says"
+  },
+  {
+   "date": "2026-06-17",
+   "who": "Modi and Trump (PMO readout)",
+   "score": 2,
+   "text": "Officials told to conclude a deal 'at the earliest'",
+   "src": "https://www.pmindia.gov.in/en/news_updates/pm-meets-president-of-the-united-states-of-america-on-the-sidelines-of-the-g7-summit-in-evian/"
+  },
+  {
+   "date": "2026-06-24",
+   "who": "Government of India",
+   "score": 1,
+   "text": "Goyal-Greer talks discussed pathways to conclude the interim deal",
+   "src": "https://newsonair.gov.in/ambassador-jamieson-greer-leads-u-s-delegation-to-india-for-bilateral-trade-agreement-talks/"
+  },
+  {
+   "date": "2026-09-30",
+   "who": "Modi and Trump",
+   "score": 1,
+   "text": "Reviewed progress in bilateral cooperation across trade",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2317267&reg=3&lang=1"
+  },
+  {
+   "date": "2026-10-01",
+   "who": "Greer (USTR)",
+   "score": 0,
+   "text": "In 'short strokes' but 'not imminent'",
+   "src": "https://www.business-standard.com/world-news/india-us-trade-deal-in-short-strokes-but-not-imminent-says-ustr-greer-126100200872_1.html"
+  },
+  {
+   "date": "2026-10-05",
+   "who": "Sitharaman",
+   "score": -1,
+   "text": "Talks have reached a plateau",
+   "src": "https://www.business-standard.com/economy/news/india-us-have-reached-a-plateau-in-trade-talks-says-fm-nirmala-sitharaman-126100500184_1.html"
+  },
+  {
+   "date": "2026-10-13",
+   "who": "Jaishankar",
+   "score": 1,
+   "text": "Deal 'heading towards a landing point'",
+   "src": "https://www.business-standard.com/external-affairs-defence-security/news/india-us-trade-deal-talks-nearing-landing-point-says-jaishankar-126101400466_1.html"
+  },
+  {
+   "date": "2026-10-15",
+   "who": "Goyal",
+   "score": 2,
+   "text": "First tranche finalised, now in legal drafting",
+   "src": "https://www.business-standard.com/world-news/first-tranche-of-india-us-deal-close-to-conclusion-says-piyush-goyal-126101501286_1.html"
+  },
+  {
+   "date": "2026-10-15",
+   "who": "Gor (US Ambassador)",
+   "score": 2,
+   "text": "'Very close to landing it'; 'confident that we will get it done'",
+   "src": "https://www.business-standard.com/world-news/india-us-trade-deal-big-items-done-both-sides-close-to-pact-says-gor-126101501434_1.html"
+  },
+  {
+   "date": "2026-10-16",
+   "who": "Sitharaman",
+   "score": 1,
+   "text": "Hopes deal 'gets concluded at the earliest'",
+   "src": "https://www.business-standard.com/economy/news/india-us-trade-deal-would-be-concluded-at-the-earliest-fm-sitharaman-126101600277_1.html"
+  },
+  {
+   "date": "2026-10-20",
+   "who": "Rubio",
+   "score": 2,
+   "text": "'Very, very close' to concluding",
+   "src": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/secretary-of-state-marco-rubio-remarks-to-the-press-19"
+  },
+  {
+   "date": "2026-10-20",
+   "who": "Trump",
+   "score": 2,
+   "text": "'Pretty close' to a deal",
+   "src": "https://www.business-standard.com/external-affairs-defence-security/news/india-us-pretty-close-to-signing-a-different-kind-of-trade-deal-trump-126102100099_1.html"
+  },
+  {
+   "date": "2026-10-22",
+   "who": "Jaishankar",
+   "score": 0,
+   "text": "Moving forward, but 'never done till it's done'",
+   "src": "https://www.freepressjournal.in/india/its-never-done-till-its-done-says-eam-s-jaishankar-on-india-us-trade-deal"
+  },
+  {
+   "date": "2026-10-26",
+   "who": "Goyal",
+   "score": 2,
+   "text": "Most talks concluded; 'fine-tuning'",
+   "src": "https://www.business-standard.com/world-news/india-us-fine-tuning-trade-pact-after-concluding-most-discussions-goyal-126102700031_1.html"
+  },
+  {
+   "date": "2026-10-26",
+   "who": "White House (spokesman Middleton)",
+   "score": 1,
+   "text": "'Productive talks' on a historic deal",
+   "src": "https://www.thehansindia.com/news/international/white-house-calls-india-talks-productive-as-piyush-goyal-says-most-trade-discussions-concluded-1136220"
+  },
+  {
+   "date": "2026-10-29",
+   "who": "Goyal",
+   "score": 1,
+   "text": "'Not a single sensitive interest of our farmers ... compromised'; deal gives India 'a very strong comparative advantage'",
+   "src": "https://www.business-standard.com/economy/news/us-trade-deal-to-give-india-strong-comparative-advantage-says-piyush-goyal-126102901763_1.html"
+  },
+  {
+   "date": "2026-10-31",
+   "who": "Gor (US Ambassador)",
+   "score": 1,
+   "text": "Hopes the two sides will finalise a trade deal",
+   "src": "https://brecorder.com/news/40446818/us-india-working-on-potential-pacts"
+  },
+  {
+   "date": "2026-11-12",
+   "who": "Goyal",
+   "score": 1,
+   "text": "'In every respect, India will have one of the best deals with the US'",
+   "src": "https://www.business-standard.com/economy/news/india-to-have-one-of-the-best-trade-deals-with-the-us-piyush-goyal-126111201505_1.html"
+  },
+  {
+   "date": "2026-11-13",
+   "who": "Goyal",
+   "score": 2,
+   "text": "'You could hear the announcement quite soon'",
+   "src": "https://www.businesstoday.in/latest/economy/story/announcement-likely-soon-piyush-goyal-gives-big-update-on-india-us-trade-deal-567260-2026-11-13"
+  },
+  {
+   "date": "2026-11-14",
+   "who": "Jaishankar",
+   "score": 1,
+   "text": "'We have sorted out the bulk of the issues'; hopes to conclude soon",
+   "src": "https://www.businesstoday.in/india/story/bulk-of-issues-sorted-out-s-jaishankar-on-india-us-trade-deal-says-remaining-concerns-more-on-washingtons-side-567453-2026-11-14"
+  },
+  {
+   "date": "2026-11-15",
+   "who": "Goyal",
+   "score": 1,
+   "text": "US recognised India would get preferential access 'with lower duties' than rivals",
+   "src": "https://aninews.in/news/business/us-assures-india-preferential-trade-access-with-lower-duties-than-competitor-countries-piyush-goyal20261115142708/"
+  },
+  {
+   "date": "2026-11-18",
+   "who": "Commerce Secretary",
+   "score": -1,
+   "text": "Can't sign 'till that tariff architecture is in place'",
+   "src": "https://www.business-standard.com/economy/news/india-us-trade-deal-signing-to-await-washington-s-new-tariff-architecture-126111801141_1.html"
+  },
+  {
+   "date": "2026-11-25",
+   "who": "Commerce Ministry",
+   "score": 1,
+   "text": "Rejects excess-capacity charge; 'committed to working closely with the United States towards the early conclusion'",
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2341690&reg=48&lang=2"
+  },
+  {
+   "date": "2026-11-27",
+   "who": "Goyal",
+   "score": 2,
+   "text": "'The US trade deal is close to culmination'; pathway 'now taking some shape'",
+   "src": "https://www.bloomberg.com/news/articles/2026-11-27/india-us-trade-deal-talks-close-to-culmination-goyal-says"
+  }
+ ],
+ "keyEvents": [
+  {
+   "date": "2025-02-13",
+   "title": "Talks launched",
+   "text": "Modi and Trump agree to negotiate a Bilateral Trade Agreement, first tranche by fall 2025.",
+   "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
+  },
+  {
+   "date": "2025-04-02",
+   "title": "26% 'reciprocal' tariff",
+   "text": "US announces a 26% tariff on Indian goods, later paused under rolling deadlines.",
+   "src": "https://www.business-standard.com/external-affairs-defence-security/news/trump-tariff-india-revised-26-percent-white-house-confusion-125040400488_1.html"
+  },
+  {
+   "date": "2025-04-21",
+   "title": "Terms of reference agreed",
+   "text": "Terms of reference for the BTA negotiations finalised and announced during the US Vice President’s visit.",
+   "src": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/april/fact-sheet-us-india-establish-terms-reference-bilateral-trade-agreement"
+  },
+  {
+   "date": "2025-07-18",
+   "title": "No breakthrough",
+   "text": "Fifth round in Washington (July 14-18) ends without a deal; the US had already pushed its tariff deadline to August 1.",
+   "src": "https://eparlib.sansad.in/bitstream/123456789/2995561/1/AU3815_MjgDN6.pdf"
+  },
+  {
+   "date": "2025-08-07",
+   "title": "50% tariff, talks frozen",
+   "text": "Extra 25% penalty over Russian oil; Trump rules out talks until resolved.",
+   "src": "https://www.business-standard.com/world-news/trump-tariffs-dispute-us-trade-india-imports-125080800105_1.html"
+  },
+  {
+   "date": "2025-09-16",
+   "title": "Talks resume",
+   "text": "US chief negotiator in New Delhi; both sides call talks positive.",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167317"
+  },
+  {
+   "date": "2025-10-22",
+   "title": "Oil assurances",
+   "text": "Trump says Modi agreed to wind down Russian oil; the US sanctions Rosneft and Lukoil the same day.",
+   "src": "https://www.business-standard.com/economy/news/trump-india-russian-oil-imports-ukraine-war-modi-talks-us-sanctions-125102300106_1.html"
+  },
+  {
+   "date": "2025-12-31",
+   "title": "Year-end target missed",
+   "text": "Commerce Secretary's goal of a 2025 signing passes.",
+   "src": "https://www.business-standard.com/economy/news/india-us-close-to-framework-trade-deal-no-timeline-yet-rajesh-agrawal-125121501182_1.html"
+  },
+  {
+   "date": "2026-02-06",
+   "title": "Framework agreed",
+   "text": "Joint statement sets an 18% US tariff; Russian-oil penalty removed. Signing expected in March.",
+   "src": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/"
+  },
+  {
+   "date": "2026-02-20",
+   "title": "Supreme Court ruling",
+   "text": "IEEPA tariffs struck down; the 18% benchmark vanishes and talks are postponed.",
+   "src": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf"
+  },
+  {
+   "date": "2026-03-16",
+   "title": "India waits",
+   "text": "India says it will sign only once the new US tariff framework is clear; Section 301 probes opened days earlier.",
+   "src": "https://www.business-standard.com/economy/news/india-us-trade-deal-tariff-reset-rajesh-agrawal-commerce-secretary-126031600808_1.html"
+  },
+  {
+   "date": "2026-04-23",
+   "title": "Back at the table",
+   "text": "First in-person round since the framework; Goyal says text is almost final.",
+   "src": "https://www.newsonair.gov.in/indian-delegation-visited-washington-d-c-for-discussions-on-bilateral-trade-agreement-between-india-us/"
+  },
+  {
+   "date": "2026-06-17",
+   "title": "Modi-Trump at G7",
+   "text": "Leaders tell officials to conclude a deal 'at the earliest'. Greer visits Delhi a week later.",
+   "src": "https://www.pmindia.gov.in/en/news_updates/pm-meets-president-of-the-united-states-of-america-on-the-sidelines-of-the-g7-summit-in-evian/"
+  },
+  {
+   "date": "2026-07-24",
+   "title": "New US tariff regime",
+   "text": "Temporary tariff expires; a 10% Section 301 (forced-labour) duty on India replaces it. Mid-July target missed.",
+   "src": "https://www.whitehouse.gov/presidential-actions/2026/07/actions-by-the-united-states-in-the-investigations-under-section-301-of-the-trade-act-of-1974-of-the-acts-policies-and-practices-of-60-economies-related-to-the-failure-of-each-economy-to-impose-and/"
+  },
+  {
+   "date": "2026-09-18",
+   "title": "Graham Act signed",
+   "text": "Law allows up to 100% tariffs on top buyers of Russian oil from October 18.",
+   "src": "https://www.govinfo.gov/app/details/PLAW-119publ111"
+  },
+  {
+   "date": "2026-10-05",
+   "title": "Talks stall",
+   "text": "Greer says not imminent; Sitharaman says talks have plateaued.",
+   "src": "https://www.business-standard.com/economy/news/india-us-have-reached-a-plateau-in-trade-talks-says-fm-nirmala-sitharaman-126100500184_1.html"
+  },
+  {
+   "date": "2026-10-16",
+   "title": "Text final; tariffs waived",
+   "text": "Goyal says text is in legal drafting; Trump waives the Graham Act tariffs.",
+   "src": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/"
+  },
+  {
+   "date": "2026-10-26",
+   "title": "'Fine-tuning'",
+   "text": "Goyal: most talks concluded, 'fine-tuning'. White House: 'productive talks'.",
+   "src": "https://www.business-standard.com/world-news/india-us-fine-tuning-trade-pact-after-concluding-most-discussions-goyal-126102700031_1.html"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "New tariff threat",
+   "text": "USTR proposes up to 25% Section 301 tariff on India, capped at 17% with a deal; hearing set for January 25, 2027.",
+   "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+  }
+ ],
+ "intent": {
+  "halfLifeDays": 30,
+  "neutralEvents": 3,
+  "meeting": 1,
+  "missedTarget": -2
+ }
+}
