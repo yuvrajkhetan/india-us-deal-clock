@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -577,6 +577,13 @@
    "score": 2,
    "text": "'The US trade deal is close to culmination'; pathway 'now taking some shape'",
    "src": "https://www.bloomberg.com/news/articles/2026-11-27/india-us-trade-deal-talks-close-to-culmination-goyal-says"
+  },
+  {
+   "date": "2026-12-01",
+   "who": "MEA (spokesperson Jaiswal)",
+   "score": 1,
+   "text": "'The India-US Bilateral Trade Agreement is at an advanced stage'",
+   "src": "https://ddnews.gov.in/en/india-us-trade-deal-at-an-advanced-stage-mea/"
   }
  ],
  "keyEvents": [
