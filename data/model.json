@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02",
+ "asOf": "2026-12-03",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -234,6 +234,11 @@
    "date": "2026-10-20",
    "label": "Rubio-Jaishankar meeting, Mumbai",
    "src": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/secretary-rubios-meeting-with-indian-external-affairs-minister-jaishankar-5"
+  },
+  {
+   "date": "2026-12-02",
+   "label": "Negotiating round, New Delhi",
+   "src": "https://aninews.in/news/business/us-trade-team-to-return-tonight-after-three-day-india-us-trade-talks-in-delhi20261202150612/"
   }
  ],
  "targets": [
