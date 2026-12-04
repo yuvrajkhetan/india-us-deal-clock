@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -589,6 +589,20 @@
    "score": 1,
    "text": "'The India-US Bilateral Trade Agreement is at an advanced stage'",
    "src": "https://ddnews.gov.in/en/india-us-trade-deal-at-an-advanced-stage-mea/"
+  },
+  {
+   "date": "2026-12-03",
+   "who": "Commerce Ministry",
+   "score": 1,
+   "text": "Teams held 'positive and forward-looking deliberations' in New Delhi round",
+   "src": "https://ddnews.gov.in/en/india-us-hold-trade-talks-in-new-delhi-to-advance-bilateral-trade-agreement/"
+  },
+  {
+   "date": "2026-12-03",
+   "who": "Goyal",
+   "score": 1,
+   "text": "Deal finalised multiple times but US policy shifts delayed it; India should 'cross the hump in the near future'",
+   "src": "https://www.aninews.in/news/business/india-us-trade-deal-finalised-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal20261203210814/"
   }
  ],
  "keyEvents": [
