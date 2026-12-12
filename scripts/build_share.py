@@ -9,9 +9,9 @@ anything is wrong. It then copies the data into index.html's
 <script type="application/json" id="model"> block, serves the site locally, opens index.html#og in headless Chromium,
 screenshots the 1200x630 share card to og.png, then rewrites the share tags
 (between <!-- share:start --> and <!-- share:end -->), the structured-data
-dateModified, and sitemap.xml with the current reading and date.
+dateModified, and sitemap.xml with the current clock and date.
 
-It also bakes the computed content (the reading, chances, inputs, events and
+It also bakes the computed content (the clock, chances, inputs, events and
 scoring) into index.html between <!-- bake:ID --> markers, so search engines
 and AI crawlers that do not run JavaScript still see the full page. The page's
 script replaces this content on load, so visitors see no difference.

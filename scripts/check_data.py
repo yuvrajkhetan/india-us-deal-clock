@@ -14,6 +14,8 @@ What it checks:
   later than today in India
 - each list is in date order
 - scores and severities use the allowed values, and stages only move up
+- stage labels match the page's stage names, signal text reads on from the
+  speaker ("says ..."), and target labels read on from "The official target to"
 - links start with https://
 - no em dashes in any text, and no exact duplicate entries
 """
@@ -26,7 +28,11 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "model.json"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
-STAGE_SCORES = {10, 20, 30, 60, 75, 85, 95, 100}
+# Stage names, as listed in the method table on the page (STAGE_LADDER in index.html).
+STAGE_LABELS = {10: "Talks launched", 20: "Scope of talks agreed", 30: "Negotiating rounds under way",
+                60: "Framework agreed", 75: "Agreement text almost final",
+                85: "Agreement text finished, in legal review", 95: "Signing date fixed", 100: "Signed"}
+STAGE_SCORES = set(STAGE_LABELS)
 SEVERITIES = {5, 15, 25, 40}
 SIGNAL_SCORES = {-2, -1, 0, 1, 2}
 
@@ -160,6 +166,8 @@ def check(model, today=None):
                     err(f"stages[{i}]: score {score} does not move up the ladder from {last}")
                 else:
                     last = score
+                if score in STAGE_LABELS and s.get("label") != STAGE_LABELS[score]:
+                    err(f"stages[{i}]: label must be {STAGE_LABELS[score]!r} for score {score}")
             if items and start and isinstance(items[0], dict) and parse_date(items[0].get("date")) and \
                     parse_date(items[0]["date"]) > start:
                 err("stages: the first stage must be dated on or before 'start'")
@@ -176,10 +184,15 @@ def check(model, today=None):
             for i, s in enumerate(items):
                 if isinstance(s, dict) and (s.get("score") not in SIGNAL_SCORES or isinstance(s.get("score"), bool)):
                     err(f"signals[{i}]: score {s.get('score')!r} is not one of -2, -1, 0, 1, 2")
+                text = s.get("text") if isinstance(s, dict) else None
+                if isinstance(text, str) and not text[:1].islower():
+                    err(f"signals[{i}]: text must read on from 'who', starting with a verb such as 'says' ({text[:40]!r})")
         elif name == "targets":
             for i, t in enumerate(items):
                 if not isinstance(t, dict):
                     continue
+                if isinstance(t.get("label"), str) and not t["label"].startswith("sign "):
+                    err(f"targets[{i}]: label must start with 'sign ' (the page shows 'The official target to <label> passes without a deal')")
                 s, d = parse_date(t.get("set")), parse_date(t.get("due"))
                 if s and d and d < s:
                     err(f"targets[{i}]: due {d} is before set {s}")

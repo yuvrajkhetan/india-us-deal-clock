@@ -1,12 +1,12 @@
 # India–US Trade Deal Clock
 
-An estimate, in the style of the Doomsday Clock, of how close India and the US are to signing the first tranche of their Bilateral Trade Agreement.
+A Doomsday-style clock showing how close India and the US are to signing the first part of their Bilateral Trade Agreement.
 
 Live page: https://yuvrajkhetan.github.io/india-us-deal-clock/
 
 ## How it works
 
-The data lives in `data/model.json`: dated, sourced statements, meetings, deadlines, obstacles and stages of the talks. The page's script turns it into the reading, the chances of signing and the history chart. A scheduled task adds new items every day by following [UPDATING.md](UPDATING.md).
+The data lives in `data/model.json`: dated, sourced statements, meetings, deadlines, obstacles and stages of the talks. The page's script turns it into a deal score out of 100, the time on the clock, the chances of signing and the history chart. A scheduled task adds new items every day by following [UPDATING.md](UPDATING.md).
 
 ## Checking and building
 
@@ -28,7 +28,7 @@ This runs the same check, copies the data into `index.html`, and regenerates thr
 
 - `og.png`, the image shown when the link is shared
 - the share tags in `index.html`
-- a pre-rendered copy of the page content, so search engines that do not run JavaScript still see the reading
+- a pre-rendered copy of the page content, so search engines that do not run JavaScript still see the clock
 
 If the page's script fails, the build stops and shows the error. The build needs Playwright for Python, which it installs from `requirements.txt` if it is missing. If Chromium is already installed at `/opt/pw-browsers/chromium` (as in Claude's cloud sessions), or at the path set in `CHROMIUM_PATH`, the build uses that browser instead of downloading Playwright's own.
 
