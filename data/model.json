@@ -41,7 +41,7 @@
   {
    "date": "2026-04-20",
    "score": 75,
-   "label": "Text almost final (officials)",
+   "label": "Text almost final, according to officials",
    "src": "https://aninews.in/news/business/first-tranche-of-trade-deal-with-us-almost-finalised-trying-to-work-out-mechanism-for-india-getting-preferential-market-access-piyush-goyal20260420212852/"
   },
   {
@@ -62,7 +62,7 @@
   },
   {
    "name": "Policy uncertainty: US reciprocal tariffs threatened",
-   "short": "Threatened US reciprocal tariffs",
+   "short": "Threatened US 'reciprocal' tariffs",
    "severity": 5,
    "start": "2025-02-13",
    "end": "2025-04-02",
@@ -70,7 +70,7 @@
   },
   {
    "name": "Dated threat: 26% US tariff paused to rolling deadlines",
-   "short": "26% US tariff paused to rolling deadlines",
+   "short": "26% US tariff, paused with rolling deadlines",
    "severity": 25,
    "start": "2025-04-02",
    "end": "2025-08-01",
@@ -102,7 +102,7 @@
   },
   {
    "name": "Policy uncertainty: US tariffs struck down, temporary stopgap in place",
-   "short": "Temporary US tariff stopgap after the court ruling",
+   "short": "Stopgap US tariff after the court ruling",
    "severity": 25,
    "start": "2026-02-20",
    "end": "2026-07-24",
@@ -126,7 +126,7 @@
   },
   {
    "name": "Graham Act: up to 100% tariff threat (18 Oct deadline)",
-   "short": "Graham Act threat of tariffs up to 100%",
+   "short": "Graham Act threat of tariffs of up to 100%",
    "severity": 25,
    "start": "2026-09-18",
    "end": "2026-10-16",
@@ -134,7 +134,7 @@
   },
   {
    "name": "Visa friction: Indian IT firms suspended from PERM",
-   "short": "Visa friction over Indian IT firms suspended from PERM",
+   "short": "Indian IT firms suspended from PERM labour certification",
    "severity": 5,
    "start": "2026-10-08",
    "end": null,
@@ -637,115 +637,115 @@
   {
    "date": "2025-02-13",
    "title": "Talks launched",
-   "text": "Modi and Trump agree to negotiate a Bilateral Trade Agreement, first tranche by fall 2025.",
+   "text": "Modi and Trump agree to negotiate a Bilateral Trade Agreement, with a first tranche by fall 2025.",
    "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
   },
   {
    "date": "2025-04-02",
    "title": "26% 'reciprocal' tariff",
-   "text": "US announces a 26% tariff on Indian goods, later paused under rolling deadlines.",
+   "text": "The US announces a 26% tariff on Indian goods, then pauses it and keeps pushing the deadline back.",
    "src": "https://www.business-standard.com/external-affairs-defence-security/news/trump-tariff-india-revised-26-percent-white-house-confusion-125040400488_1.html"
   },
   {
    "date": "2025-04-21",
    "title": "Terms of reference agreed",
-   "text": "Terms of reference for the BTA negotiations finalised and announced during the US Vice President’s visit.",
+   "text": "Both sides finalise the terms of reference for the talks during the US Vice President’s visit.",
    "src": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/april/fact-sheet-us-india-establish-terms-reference-bilateral-trade-agreement"
   },
   {
    "date": "2025-07-18",
    "title": "No breakthrough",
-   "text": "Fifth round in Washington (July 14-18) ends without a deal; the US had already pushed its tariff deadline to August 1.",
+   "text": "The fifth round in Washington (14 to 18 July) ends without a deal; the US had already pushed its tariff deadline to 1 August.",
    "src": "https://eparlib.sansad.in/bitstream/123456789/2995561/1/AU3815_MjgDN6.pdf"
   },
   {
    "date": "2025-08-07",
    "title": "50% tariff, talks frozen",
-   "text": "Extra 25% penalty over Russian oil; Trump rules out talks until resolved.",
+   "text": "An extra 25% penalty over Russian oil takes the US tariff on India to 50%; Trump rules out talks until the dispute is resolved.",
    "src": "https://www.business-standard.com/world-news/trump-tariffs-dispute-us-trade-india-imports-125080800105_1.html"
   },
   {
    "date": "2025-09-16",
    "title": "Talks resume",
-   "text": "US chief negotiator in New Delhi; both sides call talks positive.",
+   "text": "The US chief negotiator visits New Delhi, and both sides call the talks positive.",
    "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167317"
   },
   {
    "date": "2025-10-22",
    "title": "Oil assurances",
-   "text": "Trump says Modi agreed to wind down Russian oil; the US sanctions Rosneft and Lukoil the same day.",
+   "text": "Trump says Modi agreed to wind down Russian oil purchases; the same day, the US sanctions the Russian oil firms Rosneft and Lukoil.",
    "src": "https://www.business-standard.com/economy/news/trump-india-russian-oil-imports-ukraine-war-modi-talks-us-sanctions-125102300106_1.html"
   },
   {
    "date": "2025-12-31",
    "title": "Year-end target missed",
-   "text": "Commerce Secretary's goal of a 2025 signing passes.",
+   "text": "The Commerce Secretary's goal of signing in 2025 passes without a deal.",
    "src": "https://www.business-standard.com/economy/news/india-us-close-to-framework-trade-deal-no-timeline-yet-rajesh-agrawal-125121501182_1.html"
   },
   {
    "date": "2026-02-06",
    "title": "Framework agreed",
-   "text": "Joint statement sets an 18% US tariff; Russian-oil penalty removed. Signing expected in March.",
+   "text": "A joint statement sets an 18% US tariff on India and removes the Russian-oil penalty; signing is expected in March.",
    "src": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/"
   },
   {
    "date": "2026-02-20",
    "title": "Supreme Court ruling",
-   "text": "IEEPA tariffs struck down; the 18% benchmark vanishes and talks are postponed.",
+   "text": "The US Supreme Court strikes down the emergency (IEEPA) tariffs, removing the legal basis for the agreed 18% rate; talks are postponed.",
    "src": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf"
   },
   {
    "date": "2026-03-16",
-   "title": "India waits",
-   "text": "India says it will sign only once the new US tariff framework is clear; Section 301 probes opened days earlier.",
+   "title": "India holds off",
+   "text": "India says it will sign only once the new US tariff system is clear; the US had opened Section 301 investigations days earlier.",
    "src": "https://www.business-standard.com/economy/news/india-us-trade-deal-tariff-reset-rajesh-agrawal-commerce-secretary-126031600808_1.html"
   },
   {
    "date": "2026-04-23",
    "title": "Back at the table",
-   "text": "First in-person round since the framework; Goyal says text is almost final.",
+   "text": "The first in-person round since the framework; Goyal says the text is almost final.",
    "src": "https://www.newsonair.gov.in/indian-delegation-visited-washington-d-c-for-discussions-on-bilateral-trade-agreement-between-india-us/"
   },
   {
    "date": "2026-06-17",
    "title": "Modi-Trump at G7",
-   "text": "Leaders tell officials to conclude a deal 'at the earliest'. Greer visits Delhi a week later.",
+   "text": "Modi and Trump tell officials to conclude a deal 'at the earliest'; Greer visits Delhi a week later.",
    "src": "https://www.pmindia.gov.in/en/news_updates/pm-meets-president-of-the-united-states-of-america-on-the-sidelines-of-the-g7-summit-in-evian/"
   },
   {
    "date": "2026-07-24",
    "title": "New US tariff regime",
-   "text": "Temporary tariff expires; a 10% Section 301 (forced-labour) duty on India replaces it. Mid-July target missed.",
+   "text": "The temporary US tariff expires and a 10% Section 301 duty on India, from a forced-labour investigation, replaces it; the mid-July signing target is missed.",
    "src": "https://www.whitehouse.gov/presidential-actions/2026/07/actions-by-the-united-states-in-the-investigations-under-section-301-of-the-trade-act-of-1974-of-the-acts-policies-and-practices-of-60-economies-related-to-the-failure-of-each-economy-to-impose-and/"
   },
   {
    "date": "2026-09-18",
    "title": "Graham Act signed",
-   "text": "Law allows up to 100% tariffs on top buyers of Russian oil from October 18.",
+   "text": "A new US law allows tariffs of up to 100% on major buyers of Russian oil from 18 October.",
    "src": "https://www.govinfo.gov/app/details/PLAW-119publ111"
   },
   {
    "date": "2026-10-05",
    "title": "Talks stall",
-   "text": "Greer says not imminent; Sitharaman says talks have plateaued.",
+   "text": "Greer says a deal is not imminent; Sitharaman says talks have reached a plateau.",
    "src": "https://www.business-standard.com/economy/news/india-us-have-reached-a-plateau-in-trade-talks-says-fm-nirmala-sitharaman-126100500184_1.html"
   },
   {
    "date": "2026-10-16",
    "title": "Text final; tariffs waived",
-   "text": "Goyal says text is in legal drafting; Trump waives the Graham Act tariffs.",
+   "text": "Goyal says the text is in legal drafting, and Trump waives the Graham Act tariffs.",
    "src": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/"
   },
   {
    "date": "2026-10-26",
    "title": "'Fine-tuning'",
-   "text": "Goyal: most talks concluded, 'fine-tuning'. White House: 'productive talks'.",
+   "text": "Goyal says most talks are concluded and the sides are 'fine-tuning'; the White House calls them 'productive talks'.",
    "src": "https://www.business-standard.com/world-news/india-us-fine-tuning-trade-pact-after-concluding-most-discussions-goyal-126102700031_1.html"
   },
   {
    "date": "2026-11-25",
    "title": "New tariff threat",
-   "text": "USTR proposes up to 25% Section 301 tariff on India, capped at 17% with a deal; hearing set for January 25, 2027.",
+   "text": "USTR proposes a Section 301 tariff of up to 25% on India, capped at 17% if a deal is reached; a hearing is set for 25 January 2027.",
    "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
   }
  ],

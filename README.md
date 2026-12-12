@@ -1,19 +1,35 @@
 # India–US Trade Deal Clock
 
-A Doomsday-Clock-style estimate of how close India and the US are to signing the first tranche of their Bilateral Trade Agreement.
+An estimate, in the style of the Doomsday Clock, of how close India and the US are to signing the first tranche of their Bilateral Trade Agreement.
 
 Live page: https://yuvrajkhetan.github.io/india-us-deal-clock/
 
-All figures are computed in the browser from the data in `data/model.json`, which the build copies into `index.html`. The data is refreshed daily with new dated, sourced inputs; the update follows [UPDATING.md](UPDATING.md).
+## How it works
 
-## Building
+The data lives in `data/model.json`: dated, sourced statements, meetings, deadlines, obstacles and stages of the talks. The page's script turns it into the reading, the chances of signing and the history chart. A scheduled task adds new items every day by following [UPDATING.md](UPDATING.md).
+
+## Checking and building
+
+Check the data:
 
 ```bash
 python3 scripts/check_data.py
 ```
 
-checks `data/model.json` (valid fields and dates, date order, allowed scores and severities, https links, no em dashes) and lists every problem it finds.
+It lists every problem it finds: misspelt or missing fields, impossible or out-of-order dates, scores or severities outside the allowed values, links that are not `https://`, em dashes and duplicate entries.
 
-## Link preview
+Build the page:
 
-`python3 scripts/build_share.py` (needs Playwright for Python, which it installs from `requirements.txt` if missing) runs the same checks, copies `data/model.json` into `index.html`, and regenerates `og.png`, the share tags and the pre-rendered page content (so crawlers that skip JavaScript still see the readings). It stops with the page's own error if the page's script fails. If a Chromium is preinstalled at `/opt/pw-browsers/chromium` (as in Claude's cloud containers) or at the path in `CHROMIUM_PATH`, it uses that browser instead of Playwright's own. Fonts in `fonts/` are used under the SIL Open Font License.
+```bash
+python3 scripts/build_share.py
+```
+
+This runs the same check, copies the data into `index.html`, and regenerates three things:
+
+- `og.png`, the image shown when the link is shared
+- the share tags in `index.html`
+- a pre-rendered copy of the page content, so search engines that do not run JavaScript still see the reading
+
+If the page's script fails, the build stops and shows the error. The build needs Playwright for Python, which it installs from `requirements.txt` if it is missing. If Chromium is already installed at `/opt/pw-browsers/chromium` (as in Claude's cloud sessions), or at the path set in `CHROMIUM_PATH`, the build uses that browser instead of downloading Playwright's own.
+
+The fonts in `fonts/` are used under the SIL Open Font License.

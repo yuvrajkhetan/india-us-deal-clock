@@ -161,6 +161,9 @@ th{font:500 .72rem/1.2 var(--f-mono);letter-spacing:.08em;text-transform:upperca
 tr:last-child td{border-bottom:0}
 td:nth-child(2){font-family:var(--f-mono);white-space:nowrap}
 .scale{display:flex;flex-wrap:wrap;gap:8px}
+.terms{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:12px 24px;font-size:.9rem}
+.terms dt{font-weight:600}
+.terms dd{margin:2px 0 0;color:var(--muted)}
 .note{font-size:.9rem;color:var(--muted);max-width:66ch}
 footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px solid var(--line);padding-top:20px}
 .homage{font-style:italic}
@@ -232,8 +235,8 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
 
   <section aria-labelledby="latest">
     <div class="section-head">
-      <h2 id="latest">Latest inputs</h2>
-      <p>What changed in the last 30 days. <b class="pos">+</b> moves the clock toward signing, <b class="neg">−</b> away from it.</p>
+      <h2 id="latest">Latest news</h2>
+      <p>What happened in the last 30 days. <b class="pos">+</b> moves the clock toward signing, <b class="neg">−</b> moves it away. The label shows which part of the estimate it counts towards.</p>
     </div>
     <ul class="inputs" id="inputs"><!--bake:inputs--><li><span class="d">10 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Rubio:</b> 'We are very close'; no deal scheduled for G20 Miami, needs a few more weeks <a href="https://www.aninews.in/news/world/us/8220we-are-very-close8221-rubio-optimistic-on-india-us-trade-deal-says-g20-announcement-not-certain20261210034129/" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">8 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Goyal:</b> Deal 'likely to be concluded in the coming days'; finer details in final stages <a href="https://www.business-standard.com/economy/news/india-us-trade-deal-likely-to-be-concluded-in-coming-days-piyush-goyal-126120800753_1.html" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">8 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Foreign Secretary Misri:</b> 'Round-the-clock negotiation mode'; most talks done, final few details left <a href="https://www.aninews.in/news/world/asia/round-the-clock-negotiation-mode-right-now-foreign-secretary-misri-on-india-us-bta20261208204522/" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">6 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Goyal:</b> 'Fully confident' India and the US 'will soon finalise a good first-tranche' agreement <a href="https://www.business-standard.com/amp/economy/news/india-hopes-to-seal-first-tranche-of-us-trade-deal-soon-says-piyush-goyal-126120600601_1.html" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">3 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Commerce Ministry:</b> Teams held 'positive and forward-looking deliberations' in New Delhi round <a href="https://ddnews.gov.in/en/india-us-hold-trade-talks-in-new-delhi-to-advance-bilateral-trade-agreement/" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">3 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Goyal:</b> Deal finalised multiple times but US policy shifts delayed it; India should 'cross the hump in the near future' <a href="https://www.aninews.in/news/business/india-us-trade-deal-finalised-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal20261203210814/" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">2 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span>Negotiating round, New Delhi <a href="https://aninews.in/news/business/us-trade-team-to-return-tonight-after-three-day-india-us-trade-talks-in-delhi20261202150612/" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">1 Dec 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>MEA (spokesperson Jaiswal):</b> 'The India-US Bilateral Trade Agreement is at an advanced stage' <a href="https://ddnews.gov.in/en/india-us-trade-deal-at-an-advanced-stage-mea/" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">27 Nov 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Goyal:</b> 'The US trade deal is close to culmination'; pathway 'now taking some shape' <a href="https://www.bloomberg.com/news/articles/2026-11-27/india-us-trade-deal-talks-close-to-culmination-goyal-says" target="_blank" rel="noopener">Source</a></span></li><li><span class="d">25 Nov 26</span><span class="dir pos" aria-label="toward signing">+</span><span class="t"><span class="tag">Intent</span><b>Commerce Ministry:</b> Rejects excess-capacity charge; 'committed to working closely with the United States towards the early conclusion' <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2341690&amp;reg=48&amp;lang=2" target="_blank" rel="noopener">Source</a></span></li><!--/bake:inputs--></ul>
   </section>
@@ -242,38 +245,49 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   <section aria-labelledby="timeline">
     <div class="section-head">
       <h2 id="timeline">The clock since talks began</h2>
-      <p>The estimate for every day since 13 February 2025, read against the clock on the right. Marked points are the events below. Hover or tap the chart to read any day or event.</p>
+      <p>The estimate for each day since talks began on 13 February 2025. The scale on the right gives the matching time on the clock. Numbered markers are the key events listed below. Hover over or tap the chart to see any day.</p>
     </div>
     <div class="chartbox" id="chartbox"></div>
     <div class="tip" id="tip" aria-live="polite"><!--bake:tip-->Today: estimate 69.3%, clock 11:42 pm, 47% chance within 90 days.<!--/bake:tip--></div>
-    <ol class="events" id="events"><!--bake:events--><li id="ev19" data-n="19" tabindex="0"><span class="badge neg">19</span><div class="body"><span class="when">25 Nov 2026</span><h3>New tariff threat</h3><p>USTR proposes up to 25% Section 301 tariff on India, capped at 17% with a deal; hearing set for January 25, 2027. <a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:41 pm<small class="neg">▼ 1.8 min further that day</small><small class="neu">2 min further on the week</small><small class="neu">estimate 68%</small></div></li><li id="ev18" data-n="18" tabindex="0"><span class="badge pos">18</span><div class="body"><span class="when">26 Oct 2026</span><h3>'Fine-tuning'</h3><p>Goyal: most talks concluded, 'fine-tuning'. White House: 'productive talks'. <a href="https://www.business-standard.com/world-news/india-us-fine-tuning-trade-pact-after-concluding-most-discussions-goyal-126102700031_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:43 pm<small class="pos">▲ 0.3 min closer that day</small><small class="neu">1 min closer on the week</small><small class="neu">estimate 72%</small></div></li><li id="ev17" data-n="17" tabindex="0"><span class="badge pos">17</span><div class="body"><span class="when">16 Oct 2026</span><h3>Text final; tariffs waived</h3><p>Goyal says text is in legal drafting; Trump waives the Graham Act tariffs. <a href="https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:43 pm<small class="pos">▲ 4.6 min closer that day</small><small class="neu">9 min closer on the week</small><small class="neu">estimate 71%</small></div></li><li id="ev16" data-n="16" tabindex="0"><span class="badge neg">16</span><div class="body"><span class="when">5 Oct 2026</span><h3>Talks stall</h3><p>Greer says not imminent; Sitharaman says talks have plateaued. <a href="https://www.business-standard.com/economy/news/india-us-have-reached-a-plateau-in-trade-talks-says-fm-nirmala-sitharaman-126100500184_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:35 pm<small class="neg">▼ 0.5 min further that day</small><small class="neu">1 min closer on the week</small><small class="neu">estimate 58%</small></div></li><li id="ev15" data-n="15" tabindex="0"><span class="badge neg">15</span><div class="body"><span class="when">18 Sep 2026</span><h3>Graham Act signed</h3><p>Law allows up to 100% tariffs on top buyers of Russian oil from October 18. <a href="https://www.govinfo.gov/app/details/PLAW-119publ111" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:34 pm<small class="neg">▼ 4.5 min further that day</small><small class="neu">5 min further on the week</small><small class="neu">estimate 57%</small></div></li><li id="ev14" data-n="14" tabindex="0"><span class="badge pos">14</span><div class="body"><span class="when">24 Jul 2026</span><h3>New US tariff regime</h3><p>Temporary tariff expires; a 10% Section 301 (forced-labour) duty on India replaces it. Mid-July target missed. <a href="https://www.whitehouse.gov/presidential-actions/2026/07/actions-by-the-united-states-in-the-investigations-under-section-301-of-the-trade-act-of-1974-of-the-acts-policies-and-practices-of-60-economies-related-to-the-failure-of-each-economy-to-impose-and/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:42 pm<small class="pos">▲ 1.8 min closer that day</small><small class="neu">2 min closer on the week</small><small class="neu">estimate 70%</small></div></li><li id="ev13" data-n="13" tabindex="0"><span class="badge pos">13</span><div class="body"><span class="when">17 Jun 2026</span><h3>Modi-Trump at G7</h3><p>Leaders tell officials to conclude a deal 'at the earliest'. Greer visits Delhi a week later. <a href="https://www.pmindia.gov.in/en/news_updates/pm-meets-president-of-the-united-states-of-america-on-the-sidelines-of-the-g7-summit-in-evian/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:42 pm<small class="pos">▲ 0.6 min closer that day</small><small class="neu">1 min closer on the week</small><small class="neu">estimate 70%</small></div></li><li id="ev12" data-n="12" tabindex="0"><span class="badge pos">12</span><div class="body"><span class="when">23 Apr 2026</span><h3>Back at the table</h3><p>First in-person round since the framework; Goyal says text is almost final. <a href="https://www.newsonair.gov.in/indian-delegation-visited-washington-d-c-for-discussions-on-bilateral-trade-agreement-between-india-us/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:41 pm<small class="pos">▲ 0.5 min closer that day</small><small class="neu">6 min closer on the week</small><small class="neu">estimate 68%</small></div></li><li id="ev11" data-n="11" tabindex="0"><span class="badge neg">11</span><div class="body"><span class="when">16 Mar 2026</span><h3>India waits</h3><p>India says it will sign only once the new US tariff framework is clear; Section 301 probes opened days earlier. <a href="https://www.business-standard.com/economy/news/india-us-trade-deal-tariff-reset-rajesh-agrawal-commerce-secretary-126031600808_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:34 pm<small class="neg">▼ 1.4 min further that day</small><small class="neu">2 min further on the week</small><small class="neu">estimate 57%</small></div></li><li id="ev10" data-n="10" tabindex="0"><span class="badge neg">10</span><div class="body"><span class="when">20 Feb 2026</span><h3>Supreme Court ruling</h3><p>IEEPA tariffs struck down; the 18% benchmark vanishes and talks are postponed. <a href="https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:37 pm<small class="neg">▼ 1.8 min further that day</small><small class="neu">2 min further on the week</small><small class="neu">estimate 61%</small></div></li><li id="ev9" data-n="9" tabindex="0"><span class="badge pos">9</span><div class="body"><span class="when">6 Feb 2026</span><h3>Framework agreed</h3><p>Joint statement sets an 18% US tariff; Russian-oil penalty removed. Signing expected in March. <a href="https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:39 pm<small class="pos">▲ 5.0 min closer that day</small><small class="neu">16 min closer on the week</small><small class="neu">estimate 65%</small></div></li><li id="ev8" data-n="8" tabindex="0"><span class="badge neg">8</span><div class="body"><span class="when">31 Dec 2025</span><h3>Year-end target missed</h3><p>Commerce Secretary's goal of a 2025 signing passes. <a href="https://www.business-standard.com/economy/news/india-us-close-to-framework-trade-deal-no-timeline-yet-rajesh-agrawal-125121501182_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="neg">▼ 0.9 min further that day</small><small class="neu">no change on the week</small><small class="neu">estimate 40%</small></div></li><li id="ev7" data-n="7" tabindex="0"><span class="badge pos">7</span><div class="body"><span class="when">22 Oct 2025</span><h3>Oil assurances</h3><p>Trump says Modi agreed to wind down Russian oil; the US sanctions Rosneft and Lukoil the same day. <a href="https://www.business-standard.com/economy/news/trump-india-russian-oil-imports-ukraine-war-modi-talks-us-sanctions-125102300106_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="pos">▲ 0.4 min closer that day</small><small class="neu">no change on the week</small><small class="neu">estimate 40%</small></div></li><li id="ev6" data-n="6" tabindex="0"><span class="badge pos">6</span><div class="body"><span class="when">16 Sep 2025</span><h3>Talks resume</h3><p>US chief negotiator in New Delhi; both sides call talks positive. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167317" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="pos">▲ 8.0 min closer that day</small><small class="neu">9 min closer on the week</small><small class="neu">estimate 40%</small></div></li><li id="ev5" data-n="5" tabindex="0"><span class="badge neg">5</span><div class="body"><span class="when">7 Aug 2025</span><h3>50% tariff, talks frozen</h3><p>Extra 25% penalty over Russian oil; Trump rules out talks until resolved. <a href="https://www.business-standard.com/world-news/trump-tariffs-dispute-us-trade-india-imports-125080800105_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:15 pm<small class="neg">▼ 8.1 min further that day</small><small class="neu">12 min further on the week</small><small class="neu">estimate 25%</small></div></li><li id="ev4" data-n="4" tabindex="0"><span class="badge pos">4</span><div class="body"><span class="when">18 Jul 2025</span><h3>No breakthrough</h3><p>Fifth round in Washington (July 14-18) ends without a deal; the US had already pushed its tariff deadline to August 1. <a href="https://eparlib.sansad.in/bitstream/123456789/2995561/1/AU3815_MjgDN6.pdf" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:27 pm<small class="pos">▲ 0.4 min closer that day</small><small class="neu">1 min closer on the week</small><small class="neu">estimate 44%</small></div></li><li id="ev3" data-n="3" tabindex="0"><span class="badge pos">3</span><div class="body"><span class="when">21 Apr 2025</span><h3>Terms of reference agreed</h3><p>Terms of reference for the BTA negotiations finalised and announced during the US Vice President’s visit. <a href="https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/april/fact-sheet-us-india-establish-terms-reference-bilateral-trade-agreement" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="pos">▲ 3.5 min closer that day</small><small class="neu">4 min closer on the week</small><small class="neu">estimate 40%</small></div></li><li id="ev2" data-n="2" tabindex="0"><span class="badge neg">2</span><div class="body"><span class="when">2 Apr 2025</span><h3>26% 'reciprocal' tariff</h3><p>US announces a 26% tariff on Indian goods, later paused under rolling deadlines. <a href="https://www.business-standard.com/external-affairs-defence-security/news/trump-tariff-india-revised-26-percent-white-house-confusion-125040400488_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:21 pm<small class="neg">▼ 3.6 min further that day</small><small class="neu">3 min further on the week</small><small class="neu">estimate 34%</small></div></li><li id="ev1" data-n="1" tabindex="0"><span class="badge neu">1</span><div class="body"><span class="when">13 Feb 2025</span><h3>Talks launched</h3><p>Modi and Trump agree to negotiate a Bilateral Trade Agreement, first tranche by fall 2025. <a href="https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:25 pm<small class="neu">the clock starts</small><small class="neu">estimate 41%</small></div></li><!--/bake:events--></ol>
+    <ol class="events" id="events"><!--bake:events--><li id="ev19" data-n="19" tabindex="0"><span class="badge neg">19</span><div class="body"><span class="when">25 Nov 2026</span><h3>New tariff threat</h3><p>USTR proposes a Section 301 tariff of up to 25% on India, capped at 17% if a deal is reached; a hearing is set for 25 January 2027. <a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:41 pm<small class="neg">▼ 1.8 min further that day</small><small class="neu">2 min further over the week</small><small class="neu">estimate 68%</small></div></li><li id="ev18" data-n="18" tabindex="0"><span class="badge pos">18</span><div class="body"><span class="when">26 Oct 2026</span><h3>'Fine-tuning'</h3><p>Goyal says most talks are concluded and the sides are 'fine-tuning'; the White House calls them 'productive talks'. <a href="https://www.business-standard.com/world-news/india-us-fine-tuning-trade-pact-after-concluding-most-discussions-goyal-126102700031_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:43 pm<small class="pos">▲ 0.3 min closer that day</small><small class="neu">1 min closer over the week</small><small class="neu">estimate 72%</small></div></li><li id="ev17" data-n="17" tabindex="0"><span class="badge pos">17</span><div class="body"><span class="when">16 Oct 2026</span><h3>Text final; tariffs waived</h3><p>Goyal says the text is in legal drafting, and Trump waives the Graham Act tariffs. <a href="https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:43 pm<small class="pos">▲ 4.6 min closer that day</small><small class="neu">9 min closer over the week</small><small class="neu">estimate 71%</small></div></li><li id="ev16" data-n="16" tabindex="0"><span class="badge neg">16</span><div class="body"><span class="when">5 Oct 2026</span><h3>Talks stall</h3><p>Greer says a deal is not imminent; Sitharaman says talks have reached a plateau. <a href="https://www.business-standard.com/economy/news/india-us-have-reached-a-plateau-in-trade-talks-says-fm-nirmala-sitharaman-126100500184_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:35 pm<small class="neg">▼ 0.5 min further that day</small><small class="neu">1 min closer over the week</small><small class="neu">estimate 58%</small></div></li><li id="ev15" data-n="15" tabindex="0"><span class="badge neg">15</span><div class="body"><span class="when">18 Sep 2026</span><h3>Graham Act signed</h3><p>A new US law allows tariffs of up to 100% on major buyers of Russian oil from 18 October. <a href="https://www.govinfo.gov/app/details/PLAW-119publ111" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:34 pm<small class="neg">▼ 4.5 min further that day</small><small class="neu">5 min further over the week</small><small class="neu">estimate 57%</small></div></li><li id="ev14" data-n="14" tabindex="0"><span class="badge pos">14</span><div class="body"><span class="when">24 Jul 2026</span><h3>New US tariff regime</h3><p>The temporary US tariff expires and a 10% Section 301 duty on India, from a forced-labour investigation, replaces it; the mid-July signing target is missed. <a href="https://www.whitehouse.gov/presidential-actions/2026/07/actions-by-the-united-states-in-the-investigations-under-section-301-of-the-trade-act-of-1974-of-the-acts-policies-and-practices-of-60-economies-related-to-the-failure-of-each-economy-to-impose-and/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:42 pm<small class="pos">▲ 1.8 min closer that day</small><small class="neu">2 min closer over the week</small><small class="neu">estimate 70%</small></div></li><li id="ev13" data-n="13" tabindex="0"><span class="badge pos">13</span><div class="body"><span class="when">17 Jun 2026</span><h3>Modi-Trump at G7</h3><p>Modi and Trump tell officials to conclude a deal 'at the earliest'; Greer visits Delhi a week later. <a href="https://www.pmindia.gov.in/en/news_updates/pm-meets-president-of-the-united-states-of-america-on-the-sidelines-of-the-g7-summit-in-evian/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:42 pm<small class="pos">▲ 0.6 min closer that day</small><small class="neu">1 min closer over the week</small><small class="neu">estimate 70%</small></div></li><li id="ev12" data-n="12" tabindex="0"><span class="badge pos">12</span><div class="body"><span class="when">23 Apr 2026</span><h3>Back at the table</h3><p>The first in-person round since the framework; Goyal says the text is almost final. <a href="https://www.newsonair.gov.in/indian-delegation-visited-washington-d-c-for-discussions-on-bilateral-trade-agreement-between-india-us/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:41 pm<small class="pos">▲ 0.5 min closer that day</small><small class="neu">6 min closer over the week</small><small class="neu">estimate 68%</small></div></li><li id="ev11" data-n="11" tabindex="0"><span class="badge neg">11</span><div class="body"><span class="when">16 Mar 2026</span><h3>India holds off</h3><p>India says it will sign only once the new US tariff system is clear; the US had opened Section 301 investigations days earlier. <a href="https://www.business-standard.com/economy/news/india-us-trade-deal-tariff-reset-rajesh-agrawal-commerce-secretary-126031600808_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:34 pm<small class="neg">▼ 1.4 min further that day</small><small class="neu">2 min further over the week</small><small class="neu">estimate 57%</small></div></li><li id="ev10" data-n="10" tabindex="0"><span class="badge neg">10</span><div class="body"><span class="when">20 Feb 2026</span><h3>Supreme Court ruling</h3><p>The US Supreme Court strikes down the emergency (IEEPA) tariffs, removing the legal basis for the agreed 18% rate; talks are postponed. <a href="https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:37 pm<small class="neg">▼ 1.8 min further that day</small><small class="neu">2 min further over the week</small><small class="neu">estimate 61%</small></div></li><li id="ev9" data-n="9" tabindex="0"><span class="badge pos">9</span><div class="body"><span class="when">6 Feb 2026</span><h3>Framework agreed</h3><p>A joint statement sets an 18% US tariff on India and removes the Russian-oil penalty; signing is expected in March. <a href="https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:39 pm<small class="pos">▲ 5.0 min closer that day</small><small class="neu">16 min closer over the week</small><small class="neu">estimate 65%</small></div></li><li id="ev8" data-n="8" tabindex="0"><span class="badge neg">8</span><div class="body"><span class="when">31 Dec 2025</span><h3>Year-end target missed</h3><p>The Commerce Secretary's goal of signing in 2025 passes without a deal. <a href="https://www.business-standard.com/economy/news/india-us-close-to-framework-trade-deal-no-timeline-yet-rajesh-agrawal-125121501182_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="neg">▼ 0.9 min further that day</small><small class="neu">no change over the week</small><small class="neu">estimate 40%</small></div></li><li id="ev7" data-n="7" tabindex="0"><span class="badge pos">7</span><div class="body"><span class="when">22 Oct 2025</span><h3>Oil assurances</h3><p>Trump says Modi agreed to wind down Russian oil purchases; the same day, the US sanctions the Russian oil firms Rosneft and Lukoil. <a href="https://www.business-standard.com/economy/news/trump-india-russian-oil-imports-ukraine-war-modi-talks-us-sanctions-125102300106_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="pos">▲ 0.4 min closer that day</small><small class="neu">no change over the week</small><small class="neu">estimate 40%</small></div></li><li id="ev6" data-n="6" tabindex="0"><span class="badge pos">6</span><div class="body"><span class="when">16 Sep 2025</span><h3>Talks resume</h3><p>The US chief negotiator visits New Delhi, and both sides call the talks positive. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167317" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="pos">▲ 8.0 min closer that day</small><small class="neu">9 min closer over the week</small><small class="neu">estimate 40%</small></div></li><li id="ev5" data-n="5" tabindex="0"><span class="badge neg">5</span><div class="body"><span class="when">7 Aug 2025</span><h3>50% tariff, talks frozen</h3><p>An extra 25% penalty over Russian oil takes the US tariff on India to 50%; Trump rules out talks until the dispute is resolved. <a href="https://www.business-standard.com/world-news/trump-tariffs-dispute-us-trade-india-imports-125080800105_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:15 pm<small class="neg">▼ 8.1 min further that day</small><small class="neu">12 min further over the week</small><small class="neu">estimate 25%</small></div></li><li id="ev4" data-n="4" tabindex="0"><span class="badge pos">4</span><div class="body"><span class="when">18 Jul 2025</span><h3>No breakthrough</h3><p>The fifth round in Washington (14 to 18 July) ends without a deal; the US had already pushed its tariff deadline to 1 August. <a href="https://eparlib.sansad.in/bitstream/123456789/2995561/1/AU3815_MjgDN6.pdf" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:27 pm<small class="pos">▲ 0.4 min closer that day</small><small class="neu">1 min closer over the week</small><small class="neu">estimate 44%</small></div></li><li id="ev3" data-n="3" tabindex="0"><span class="badge pos">3</span><div class="body"><span class="when">21 Apr 2025</span><h3>Terms of reference agreed</h3><p>Both sides finalise the terms of reference for the talks during the US Vice President’s visit. <a href="https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/april/fact-sheet-us-india-establish-terms-reference-bilateral-trade-agreement" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:24 pm<small class="pos">▲ 3.5 min closer that day</small><small class="neu">4 min closer over the week</small><small class="neu">estimate 40%</small></div></li><li id="ev2" data-n="2" tabindex="0"><span class="badge neg">2</span><div class="body"><span class="when">2 Apr 2025</span><h3>26% 'reciprocal' tariff</h3><p>The US announces a 26% tariff on Indian goods, then pauses it and keeps pushing the deadline back. <a href="https://www.business-standard.com/external-affairs-defence-security/news/trump-tariff-india-revised-26-percent-white-house-confusion-125040400488_1.html" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:21 pm<small class="neg">▼ 3.6 min further that day</small><small class="neu">3 min further over the week</small><small class="neu">estimate 34%</small></div></li><li id="ev1" data-n="1" tabindex="0"><span class="badge neu">1</span><div class="body"><span class="when">13 Feb 2025</span><h3>Talks launched</h3><p>Modi and Trump agree to negotiate a Bilateral Trade Agreement, with a first tranche by fall 2025. <a href="https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/" target="_blank" rel="noopener">Source</a></p></div><div class="val num">11:25 pm<small class="neu">the clock starts</small><small class="neu">estimate 41%</small></div></li><!--/bake:events--></ol>
   </section>
 
   <section aria-labelledby="drivers">
     <div class="section-head">
       <h2 id="drivers">How the estimate is built</h2>
-      <p>Three factors, each scored 0 to 100%, combined by weight into one estimate. The estimate sets the time on the clock.</p>
+      <p>Three factors, each scored from 0 to 100%, are weighted and added up to give one estimate. The estimate sets the time on the clock.</p>
     </div>
-    <div class="factors" id="factors"><!--bake:factors--><div class="factor"><div class="name">Progress<span>weight 50%</span></div><div class="bar" role="img" aria-label="Progress 85 percent"><i style="width:85%"></i></div><div class="score num">85% <span>× 50% = 42.5</span></div><div class="why">Current stage: text finalised, in legal drafting (since 15 Oct 2026). Signing is 100%.</div></div><div class="factor"><div class="name">Obstacles<span>weight 30%</span></div><div class="bar" role="img" aria-label="Obstacles 40 percent"><i style="width:40%"></i></div><div class="score num">40% <span>× 30% = 12.0</span></div><div class="why">100% minus live obstacles: Market-access gaps on agriculture, dairy and non-tariff barriers (−15); Russian oil purchases back in dispute (−15); Visa friction over Indian IT firms suspended from PERM (−5); Proposed 25% Section 301 overcapacity tariff (−25).</div></div><div class="factor"><div class="name">Intent<span>weight 20%</span></div><div class="bar" role="img" aria-label="Intent 74 percent"><i style="width:74.14332367454293%"></i></div><div class="score num">74% <span>× 20% = 14.8</span></div><div class="why">Recent tone of what both sides say and do: +0.97 on a −2 to +2 scale, from 26 statements, meetings and missed dates in the last 60 days. Recent events count most.</div></div><div class="total"><div class="main"><span>Estimate</span><span class="num">69.3% · 18 min to midnight</span></div></div><!--/bake:factors--></div>
+    <div class="factors" id="factors"><!--bake:factors--><div class="factor"><div class="name">Progress<span>weight 50%</span></div><div class="bar" role="img" aria-label="Progress 85 percent"><i style="width:85%"></i></div><div class="score num">85% <span>× 50% = 42.5</span></div><div class="why">Current stage: text finalised, in legal drafting, since 15 Oct 2026. Signing would score 100%.</div></div><div class="factor"><div class="name">Obstacles<span>weight 30%</span></div><div class="bar" role="img" aria-label="Obstacles 40 percent"><i style="width:40%"></i></div><div class="score num">40% <span>× 30% = 12.0</span></div><div class="why">Starts at 100%, minus each obstacle not yet resolved: Market-access gaps on agriculture, dairy and non-tariff barriers (−15); Russian oil purchases back in dispute (−15); Indian IT firms suspended from PERM labour certification (−5); Proposed 25% Section 301 overcapacity tariff (−25).</div></div><div class="factor"><div class="name">Intent<span>weight 20%</span></div><div class="bar" role="img" aria-label="Intent 74 percent"><i style="width:74.14332367454293%"></i></div><div class="score num">74% <span>× 20% = 14.8</span></div><div class="why">The tone of official statements, meetings and missed deadlines, with newer ones counting more: +0.97 on a scale from −2 (hostile) to +2 (deal imminent). There were 26 of these in the last 60 days.</div></div><div class="total"><div class="main"><span>Estimate</span><span class="num">69.3% · 18 min to midnight</span></div></div><!--/bake:factors--></div>
   </section>
 
   <section aria-labelledby="method">
     <div class="section-head">
       <h2 id="method">Methodology</h2>
-      <p>Every input is dated and sourced, and the same inputs always give the same result.</p>
+      <p>Every item has a date and links to a public source. The scores follow fixed rules, so anyone with the same items gets the same reading.</p>
     </div>
     <ol class="steps">
       <li><div><h3>Score three factors from 0 to 100%</h3>
-        <div class="tablebox"><table><thead><tr><th>Factor</th><th>Weight</th><th>How it is scored</th></tr></thead><tbody id="methodTable"><!--bake:methodTable--><tr><td><b>Progress</b></td><td>50%</td><td>The furthest stage reached:<ul class="ladder"><li><b>10</b><span>Talks launched</span></li><li><b>20</b><span>Scope agreed</span></li><li><b>30</b><span>Negotiating rounds</span></li><li><b>60</b><span>Framework agreed</span></li><li><b>75</b><span>Text almost final</span></li><li><b>85</b><span>Text in legal review</span></li><li><b>95</b><span>Signing date fixed</span></li><li><b>100</b><span>Signed</span></li></ul></td></tr><tr><td><b>Obstacles</b></td><td>30%</td><td>100% minus each live obstacle, restored when it is resolved:<ul class="ladder"><li><b>−40</b><span>Talks suspended</span></li><li><b>−25</b><span>Punitive measure, dated threat or legal basis struck down</span></li><li><b>−15</b><span>Core issue or pending review</span></li><li><b>−5</b><span>Side irritant</span></li></ul></td></tr><tr><td><b>Intent</b></td><td>20%</td><td>Recent tone of what both sides say and do:<ul class="ladder"><li><b>±2</b><span>Statements, at face value</span></li><li><b>+1</b><span>Meetings</span></li><li><b>−1</b><span>Postponed rounds</span></li><li><b>−2</b><span>Missed signing dates</span></li></ul><p class="mnote">Each event’s weight halves every 30 days, so silence drifts back to neutral.</p></td></tr><!--/bake:methodTable--></tbody></table></div></div></li>
-      <li><div><h3>Combine them and set the clock</h3><p>Like the Doomsday Clock, the dial shows the last hour: 0% is 60 minutes out, signing is midnight.</p>
+        <div class="tablebox"><table><thead><tr><th>Factor</th><th>Weight</th><th>How it is scored</th></tr></thead><tbody id="methodTable"><!--bake:methodTable--><tr><td><b>Progress</b></td><td>50%</td><td>The furthest stage reached:<ul class="ladder"><li><b>10</b><span>Talks launched</span></li><li><b>20</b><span>Scope agreed</span></li><li><b>30</b><span>Negotiating rounds</span></li><li><b>60</b><span>Framework agreed</span></li><li><b>75</b><span>Text almost final</span></li><li><b>85</b><span>Text in legal review</span></li><li><b>95</b><span>Signing date fixed</span></li><li><b>100</b><span>Signed</span></li></ul></td></tr><tr><td><b>Obstacles</b></td><td>30%</td><td>Starts at 100%. Each obstacle takes off points until it is resolved:<ul class="ladder"><li><b>−40</b><span>Talks suspended</span></li><li><b>−25</b><span>Punitive tariff, a threat with a deadline, or the deal’s legal basis struck down</span></li><li><b>−15</b><span>Major open issue or pending US review</span></li><li><b>−5</b><span>Minor irritant</span></li></ul></td></tr><tr><td><b>Intent</b></td><td>20%</td><td>The tone of what officials on both sides say and do:<ul class="ladder"><li><b>±2</b><span>Official statements, taken at face value</span></li><li><b>+1</b><span>Meetings and calls</span></li><li><b>−1</b><span>Postponed or cancelled rounds</span></li><li><b>−2</b><span>Missed official signing targets</span></li></ul><p class="mnote">An item counts half as much after 30 days and a quarter after 60, so with no news, Intent drifts back to a neutral 50%.</p></td></tr><!--/bake:methodTable--></tbody></table></div></div></li>
+      <li><div><h3>Combine them and set the clock</h3><p>Like the Doomsday Clock, the dial shows only the last hour before midnight. An estimate of 0% puts the clock at 11:00 pm, 60 minutes to midnight. An estimate of 100% is midnight: the signing.</p>
         <div class="formula">Estimate = 50% × Progress + 30% × Obstacles + 20% × Intent<br>Minutes to midnight = 60 × (100% − Estimate)</div></div></li>
-      <li><div><h3>Convert to a chance of signing</h3><p>An S-curve centred on 70% gives the 90-day chance. The 30- and 60-day figures spread it evenly across the three months.</p><div class="scale" id="scale"><!--bake:scale--><span class="chip" style="background:none;padding-left:0;color:var(--muted)">Estimate → 90-day chance:</span><span class="chip">50% → 3%</span><span class="chip">60% → 16%</span><span class="chip">70% → 50%</span><span class="chip">80% → 84%</span><span class="chip">90% → 97%</span><!--/bake:scale--></div></div></li>
-      <li><div><h3>Update daily</h3><p>New inputs are added every day. Only public information counts.</p></div></li>
+      <li><div><h3>Convert to a chance of signing</h3><p>An S-shaped curve turns the estimate into a chance of signing within 90 days. An estimate of 70% gives a 50% chance, and the chance changes fastest around that point. The 30- and 60-day chances assume signing is equally likely on any day in those 90 days. The curve is a judgement, not fitted to past trade deals.</p><div class="scale" id="scale"><!--bake:scale--><span class="chip" style="background:none;padding-left:0;color:var(--muted)">Estimate → 90-day chance:</span><span class="chip">50% → 3%</span><span class="chip">60% → 16%</span><span class="chip">70% → 50%</span><span class="chip">80% → 84%</span><span class="chip">90% → 97%</span><!--/bake:scale--></div></div></li>
+      <li><div><h3>Updated daily</h3><p>Every day, new public statements, meetings, deadlines and tariff actions are added, each with its source.</p></div></li>
     </ol>
+    <div class="section-head">
+      <h3>Terms used on this page</h3>
+    </div>
+    <dl class="terms">
+      <div><dt>BTA, first tranche</dt><dd>The Bilateral Trade Agreement India and the US agreed to negotiate in February 2025. The first tranche is its first, interim part.</dd></div>
+      <div><dt>USTR</dt><dd>The Office of the US Trade Representative, which leads US trade negotiations.</dd></div>
+      <div><dt>Section 301</dt><dd>A US trade law that lets USTR investigate another country’s trade practices and impose tariffs in response.</dd></div>
+      <div><dt>IEEPA</dt><dd>The International Emergency Economic Powers Act, the emergency law behind the 2025 US “reciprocal” tariffs until the Supreme Court struck those tariffs down in February 2026.</dd></div>
+      <div><dt>Graham Act</dt><dd>A 2026 US sanctions law allowing tariffs of up to 100% on major buyers of Russian oil.</dd></div>
+      <div><dt>PERM</dt><dd>US labour certification, a required step for most employer-sponsored green cards.</dd></div>
+    </dl>
   </section>
 
   <footer>
-    <p>Not affiliated with either government. Each input links to its source; quoted phrases are short excerpts from those reports.</p>
+    <p>Not affiliated with either government. Each item links to its source; words in quotation marks are short excerpts from those reports.</p>
     <p class="homage">Inspired by the <a href="https://thebulletin.org/doomsday-clock/" target="_blank" rel="noopener">Doomsday Clock</a> of the Bulletin of the Atomic Scientists.</p>
   </footer>
 </div>
@@ -323,7 +337,7 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   {
    "date": "2026-04-20",
    "score": 75,
-   "label": "Text almost final (officials)",
+   "label": "Text almost final, according to officials",
    "src": "https://aninews.in/news/business/first-tranche-of-trade-deal-with-us-almost-finalised-trying-to-work-out-mechanism-for-india-getting-preferential-market-access-piyush-goyal20260420212852/"
   },
   {
@@ -344,7 +358,7 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   },
   {
    "name": "Policy uncertainty: US reciprocal tariffs threatened",
-   "short": "Threatened US reciprocal tariffs",
+   "short": "Threatened US 'reciprocal' tariffs",
    "severity": 5,
    "start": "2025-02-13",
    "end": "2025-04-02",
@@ -352,7 +366,7 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   },
   {
    "name": "Dated threat: 26% US tariff paused to rolling deadlines",
-   "short": "26% US tariff paused to rolling deadlines",
+   "short": "26% US tariff, paused with rolling deadlines",
    "severity": 25,
    "start": "2025-04-02",
    "end": "2025-08-01",
@@ -384,7 +398,7 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   },
   {
    "name": "Policy uncertainty: US tariffs struck down, temporary stopgap in place",
-   "short": "Temporary US tariff stopgap after the court ruling",
+   "short": "Stopgap US tariff after the court ruling",
    "severity": 25,
    "start": "2026-02-20",
    "end": "2026-07-24",
@@ -408,7 +422,7 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   },
   {
    "name": "Graham Act: up to 100% tariff threat (18 Oct deadline)",
-   "short": "Graham Act threat of tariffs up to 100%",
+   "short": "Graham Act threat of tariffs of up to 100%",
    "severity": 25,
    "start": "2026-09-18",
    "end": "2026-10-16",
@@ -416,7 +430,7 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   },
   {
    "name": "Visa friction: Indian IT firms suspended from PERM",
-   "short": "Visa friction over Indian IT firms suspended from PERM",
+   "short": "Indian IT firms suspended from PERM labour certification",
    "severity": 5,
    "start": "2026-10-08",
    "end": null,
@@ -919,115 +933,115 @@ footer{font-size:.82rem;color:var(--muted);display:grid;gap:6px;border-top:1px s
   {
    "date": "2025-02-13",
    "title": "Talks launched",
-   "text": "Modi and Trump agree to negotiate a Bilateral Trade Agreement, first tranche by fall 2025.",
+   "text": "Modi and Trump agree to negotiate a Bilateral Trade Agreement, with a first tranche by fall 2025.",
    "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
   },
   {
    "date": "2025-04-02",
    "title": "26% 'reciprocal' tariff",
-   "text": "US announces a 26% tariff on Indian goods, later paused under rolling deadlines.",
+   "text": "The US announces a 26% tariff on Indian goods, then pauses it and keeps pushing the deadline back.",
    "src": "https://www.business-standard.com/external-affairs-defence-security/news/trump-tariff-india-revised-26-percent-white-house-confusion-125040400488_1.html"
   },
   {
    "date": "2025-04-21",
    "title": "Terms of reference agreed",
-   "text": "Terms of reference for the BTA negotiations finalised and announced during the US Vice President’s visit.",
+   "text": "Both sides finalise the terms of reference for the talks during the US Vice President’s visit.",
    "src": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/april/fact-sheet-us-india-establish-terms-reference-bilateral-trade-agreement"
   },
   {
    "date": "2025-07-18",
    "title": "No breakthrough",
-   "text": "Fifth round in Washington (July 14-18) ends without a deal; the US had already pushed its tariff deadline to August 1.",
+   "text": "The fifth round in Washington (14 to 18 July) ends without a deal; the US had already pushed its tariff deadline to 1 August.",
    "src": "https://eparlib.sansad.in/bitstream/123456789/2995561/1/AU3815_MjgDN6.pdf"
   },
   {
    "date": "2025-08-07",
    "title": "50% tariff, talks frozen",
-   "text": "Extra 25% penalty over Russian oil; Trump rules out talks until resolved.",
+   "text": "An extra 25% penalty over Russian oil takes the US tariff on India to 50%; Trump rules out talks until the dispute is resolved.",
    "src": "https://www.business-standard.com/world-news/trump-tariffs-dispute-us-trade-india-imports-125080800105_1.html"
   },
   {
    "date": "2025-09-16",
    "title": "Talks resume",
-   "text": "US chief negotiator in New Delhi; both sides call talks positive.",
+   "text": "The US chief negotiator visits New Delhi, and both sides call the talks positive.",
    "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167317"
   },
   {
    "date": "2025-10-22",
    "title": "Oil assurances",
-   "text": "Trump says Modi agreed to wind down Russian oil; the US sanctions Rosneft and Lukoil the same day.",
+   "text": "Trump says Modi agreed to wind down Russian oil purchases; the same day, the US sanctions the Russian oil firms Rosneft and Lukoil.",
    "src": "https://www.business-standard.com/economy/news/trump-india-russian-oil-imports-ukraine-war-modi-talks-us-sanctions-125102300106_1.html"
   },
   {
    "date": "2025-12-31",
    "title": "Year-end target missed",
-   "text": "Commerce Secretary's goal of a 2025 signing passes.",
+   "text": "The Commerce Secretary's goal of signing in 2025 passes without a deal.",
    "src": "https://www.business-standard.com/economy/news/india-us-close-to-framework-trade-deal-no-timeline-yet-rajesh-agrawal-125121501182_1.html"
   },
   {
    "date": "2026-02-06",
    "title": "Framework agreed",
-   "text": "Joint statement sets an 18% US tariff; Russian-oil penalty removed. Signing expected in March.",
+   "text": "A joint statement sets an 18% US tariff on India and removes the Russian-oil penalty; signing is expected in March.",
    "src": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/"
   },
   {
    "date": "2026-02-20",
    "title": "Supreme Court ruling",
-   "text": "IEEPA tariffs struck down; the 18% benchmark vanishes and talks are postponed.",
+   "text": "The US Supreme Court strikes down the emergency (IEEPA) tariffs, removing the legal basis for the agreed 18% rate; talks are postponed.",
    "src": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf"
   },
   {
    "date": "2026-03-16",
-   "title": "India waits",
-   "text": "India says it will sign only once the new US tariff framework is clear; Section 301 probes opened days earlier.",
+   "title": "India holds off",
+   "text": "India says it will sign only once the new US tariff system is clear; the US had opened Section 301 investigations days earlier.",
    "src": "https://www.business-standard.com/economy/news/india-us-trade-deal-tariff-reset-rajesh-agrawal-commerce-secretary-126031600808_1.html"
   },
   {
    "date": "2026-04-23",
    "title": "Back at the table",
-   "text": "First in-person round since the framework; Goyal says text is almost final.",
+   "text": "The first in-person round since the framework; Goyal says the text is almost final.",
    "src": "https://www.newsonair.gov.in/indian-delegation-visited-washington-d-c-for-discussions-on-bilateral-trade-agreement-between-india-us/"
   },
   {
    "date": "2026-06-17",
    "title": "Modi-Trump at G7",
-   "text": "Leaders tell officials to conclude a deal 'at the earliest'. Greer visits Delhi a week later.",
+   "text": "Modi and Trump tell officials to conclude a deal 'at the earliest'; Greer visits Delhi a week later.",
    "src": "https://www.pmindia.gov.in/en/news_updates/pm-meets-president-of-the-united-states-of-america-on-the-sidelines-of-the-g7-summit-in-evian/"
   },
   {
    "date": "2026-07-24",
    "title": "New US tariff regime",
-   "text": "Temporary tariff expires; a 10% Section 301 (forced-labour) duty on India replaces it. Mid-July target missed.",
+   "text": "The temporary US tariff expires and a 10% Section 301 duty on India, from a forced-labour investigation, replaces it; the mid-July signing target is missed.",
    "src": "https://www.whitehouse.gov/presidential-actions/2026/07/actions-by-the-united-states-in-the-investigations-under-section-301-of-the-trade-act-of-1974-of-the-acts-policies-and-practices-of-60-economies-related-to-the-failure-of-each-economy-to-impose-and/"
   },
   {
    "date": "2026-09-18",
    "title": "Graham Act signed",
-   "text": "Law allows up to 100% tariffs on top buyers of Russian oil from October 18.",
+   "text": "A new US law allows tariffs of up to 100% on major buyers of Russian oil from 18 October.",
    "src": "https://www.govinfo.gov/app/details/PLAW-119publ111"
   },
   {
    "date": "2026-10-05",
    "title": "Talks stall",
-   "text": "Greer says not imminent; Sitharaman says talks have plateaued.",
+   "text": "Greer says a deal is not imminent; Sitharaman says talks have reached a plateau.",
    "src": "https://www.business-standard.com/economy/news/india-us-have-reached-a-plateau-in-trade-talks-says-fm-nirmala-sitharaman-126100500184_1.html"
   },
   {
    "date": "2026-10-16",
    "title": "Text final; tariffs waived",
-   "text": "Goyal says text is in legal drafting; Trump waives the Graham Act tariffs.",
+   "text": "Goyal says the text is in legal drafting, and Trump waives the Graham Act tariffs.",
    "src": "https://www.whitehouse.gov/presidential-actions/2026/10/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026/"
   },
   {
    "date": "2026-10-26",
    "title": "'Fine-tuning'",
-   "text": "Goyal: most talks concluded, 'fine-tuning'. White House: 'productive talks'.",
+   "text": "Goyal says most talks are concluded and the sides are 'fine-tuning'; the White House calls them 'productive talks'.",
    "src": "https://www.business-standard.com/world-news/india-us-fine-tuning-trade-pact-after-concluding-most-discussions-goyal-126102700031_1.html"
   },
   {
    "date": "2026-11-25",
    "title": "New tariff threat",
-   "text": "USTR proposes up to 25% Section 301 tariff on India, capped at 17% with a deal; hearing set for January 25, 2027.",
+   "text": "USTR proposes a Section 301 tariff of up to 25% on India, capped at 17% if a deal is reached; a hearing is set for 25 January 2027.",
    "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
   }
  ],
@@ -1162,8 +1176,8 @@ const items = [];
 m.signals.forEach(s => items.push({d:DAY(s.date), tag:'Intent', dir:s.score, text:'<b>' + esc(s.who) + ':</b> ' + esc(s.text), src:s.src}));
 m.stages.forEach(s => items.push({d:DAY(s.date), tag:'Progress', dir:1, text:esc(s.label), src:s.src}));
 m.engagements.forEach(e => items.push({d:DAY(e.date), tag:'Intent', dir:1, text:esc(e.label), src:e.src}));
-m.targets.forEach(t => items.push({d:DAY(t.due)+1, tag:'Intent', dir:-1, text:'Official signing date missed: ' + esc(t.label), src:t.src}));
-m.blockers.forEach(b => { items.push({d:DAY(b.start), tag:'Obstacle', dir:-1, text:'New: ' + esc(b.name), src:b.src}); if (b.end) items.push({d:DAY(b.end), tag:'Obstacle', dir:1, text:'Resolved: ' + esc(b.name), src:b.src}); });
+m.targets.forEach(t => items.push({d:DAY(t.due)+1, tag:'Intent', dir:-1, text:'Official signing target missed: ' + esc(t.label), src:t.src}));
+m.blockers.forEach(b => { const n = esc(b.short || b.name); items.push({d:DAY(b.start), tag:'Obstacle', dir:-1, text:'New obstacle: ' + n, src:b.src}); if (b.end) items.push({d:DAY(b.end), tag:'Obstacle', dir:1, text:'Obstacle resolved: ' + n, src:b.src}); });
 const recent = items.filter(x => x.d <= asOf && x.d > asOf-30).sort((a,b) => b.d - a.d || b.dir - a.dir).slice(0, 10);
 document.getElementById('inputs').innerHTML = recent.map(x => {
   const c = x.dir > 0 ? 'pos' : x.dir < 0 ? 'neg' : 'neu', g = x.dir > 0 ? '+' : x.dir < 0 ? '−' : '·';
@@ -1173,9 +1187,9 @@ document.getElementById('inputs').innerHTML = recent.map(x => {
 /* Factors */
 const stageNow = STAGES.filter(s => s.d <= asOf).reduce((a, s) => !a || s.score > a.score ? s : a, null);
 const F = [
-  {k:'progress', name:'Progress', v:now.P, why: stageNow ? 'Current stage: ' + stageNow.label.toLowerCase() + ' (since ' + fmt(stageNow.d) + '). Signing is 100%.' : 'No stage reached yet.'},
-  {k:'obstacles', name:'Obstacles', v:now.O, why: now.active.length ? '100% minus live obstacles: ' + now.active.map(b => (b.short || b.name) + ' (−' + b.severity + ')').join('; ') + '.' : 'No live obstacles.'},
-  {k:'intent', name:'Intent', v:now.I, why: 'Recent tone of what both sides say and do: ' + (now.tone>=0?'+':'') + now.tone.toFixed(2) + ' on a −2 to +2 scale, from ' + now.recent + ' statements, meetings and missed dates in the last 60 days. Recent events count most.'}
+  {k:'progress', name:'Progress', v:now.P, why: stageNow ? 'Current stage: ' + stageNow.label.toLowerCase() + ', since ' + fmt(stageNow.d) + '. Signing would score 100%.' : 'No stage reached yet.'},
+  {k:'obstacles', name:'Obstacles', v:now.O, why: now.active.length ? 'Starts at 100%, minus each obstacle not yet resolved: ' + now.active.map(b => (b.short || b.name) + ' (−' + b.severity + ')').join('; ') + '.' : 'No unresolved obstacles, so the full 100%.'},
+  {k:'intent', name:'Intent', v:now.I, why: 'The tone of official statements, meetings and missed deadlines, with newer ones counting more: ' + (now.tone>=0?'+':'') + now.tone.toFixed(2) + ' on a scale from −2 (hostile) to +2 (deal imminent). There were ' + now.recent + ' of these in the last 60 days.'}
 ];
 document.getElementById('factors').innerHTML = F.map(f =>
   '<div class="factor"><div class="name">' + f.name + '<span>weight ' + W[f.k] + '%</span></div>' +
@@ -1259,7 +1273,7 @@ function drawChart(){
 const list = document.getElementById('events');
 list.innerHTML = evs.slice().reverse().map(e => {
   const p = at(e.d), wk = minsLeft(at(e.d-7).sc) - minsLeft(p.sc);
-  const week = e.d <= start ? '' : '<small class="neu">' + (wk === 0 ? 'no change on the week' : hm(Math.abs(wk)) + (wk > 0 ? ' closer' : ' further') + ' on the week') + '</small>';
+  const week = e.d <= start ? '' : '<small class="neu">' + (wk === 0 ? 'no change over the week' : hm(Math.abs(wk)) + (wk > 0 ? ' closer' : ' further') + ' over the week') + '</small>';
   return '<li id="ev' + e.n + '" data-n="' + e.n + '" tabindex="0"><span class="badge ' + e.cls + '">' + e.n + '</span><div class="body"><span class="when">' + fmt(e.d) + '</span><h3>' + esc(e.title) + '</h3><p>' + esc(e.text) + ' <a href="' + esc(e.src) + '" target="_blank" rel="noopener">Source</a></p></div>' +
          '<div class="val num">' + clockTime(p.sc) + '<small class="' + e.cls + '">' + effText(e) + '</small>' + week + '<small class="neu">estimate ' + Math.round(p.sc) + '%</small></div></li>';
 }).join('');
@@ -1282,8 +1296,8 @@ if ('ResizeObserver' in window) new ResizeObserver(relayout).observe(box); else 
 /* Method */
 const rows = [
   ['Progress', W.progress, 'The furthest stage reached:', [[10,'Talks launched'],[20,'Scope agreed'],[30,'Negotiating rounds'],[60,'Framework agreed'],[75,'Text almost final'],[85,'Text in legal review'],[95,'Signing date fixed'],[100,'Signed']]],
-  ['Obstacles', W.obstacles, '100% minus each live obstacle, restored when it is resolved:', [[-40,'Talks suspended'],[-25,'Punitive measure, dated threat or legal basis struck down'],[-15,'Core issue or pending review'],[-5,'Side irritant']]],
-  ['Intent', W.intent, 'Recent tone of what both sides say and do:', [['±2','Statements, at face value'],[1,'Meetings'],[-1,'Postponed rounds'],[-2,'Missed signing dates']], 'Each event\u2019s weight halves every 30 days, so silence drifts back to neutral.']
+  ['Obstacles', W.obstacles, 'Starts at 100%. Each obstacle takes off points until it is resolved:', [[-40,'Talks suspended'],[-25,'Punitive tariff, a threat with a deadline, or the deal’s legal basis struck down'],[-15,'Major open issue or pending US review'],[-5,'Minor irritant']]],
+  ['Intent', W.intent, 'The tone of what officials on both sides say and do:', [['±2','Official statements, taken at face value'],[1,'Meetings and calls'],[-1,'Postponed or cancelled rounds'],[-2,'Missed official signing targets']], 'An item counts half as much after ' + IN.halfLifeDays + ' days and a quarter after ' + 2*IN.halfLifeDays + ', so with no news, Intent drifts back to a neutral 50%.']
 ];
 const sgn = v => typeof v !== 'number' ? v : v < 0 ? '\u2212' + (-v) : v < 10 ? '+' + v : String(v);
 document.getElementById('methodTable').innerHTML = rows.map(r => '<tr><td><b>' + r[0] + '</b></td><td>' + r[1] + '%</td><td>' + r[2] +
