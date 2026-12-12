@@ -1,0 +1,2 @@
+# Python packages for scripts/build_share.py (installed automatically if missing).
+playwright==1.66.0

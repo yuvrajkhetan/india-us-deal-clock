@@ -23,10 +23,22 @@ import pathlib
 import re
 import json
 import os
+import subprocess
+import sys
 import threading
 
-from playwright.sync_api import TimeoutError as PlaywrightTimeout
-from playwright.sync_api import sync_playwright
+try:
+    from playwright.sync_api import TimeoutError as PlaywrightTimeout
+    from playwright.sync_api import sync_playwright
+except ModuleNotFoundError:
+    # Fresh machines (including each scheduled run's new cloud container) lack the Python package.
+    # Install the pinned version from requirements.txt once, then carry on. Only the package is
+    # installed: the browser comes from CHROMIUM below, or from `playwright install chromium`.
+    reqs = pathlib.Path(__file__).resolve().parent.parent / "requirements.txt"
+    print("Playwright for Python is not installed; installing it from requirements.txt ...", flush=True)
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "--quiet", "-r", str(reqs)])
+    from playwright.sync_api import TimeoutError as PlaywrightTimeout
+    from playwright.sync_api import sync_playwright
 
 import check_data
 
