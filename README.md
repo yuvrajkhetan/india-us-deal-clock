@@ -32,4 +32,12 @@ This runs the same check, copies the data into `index.html`, and regenerates thr
 
 If the page's script fails, the build stops and shows the error. The build needs Playwright for Python, which it installs from `requirements.txt` if it is missing. If Chromium is already installed at `/opt/pw-browsers/chromium` (as in Claude's cloud sessions), or at the path set in `CHROMIUM_PATH`, the build uses that browser instead of downloading Playwright's own.
 
+Build the copy for the Claude artifact:
+
+```bash
+python3 scripts/build_artifact.py
+```
+
+This writes `artifact.html` from `index.html`, with fonts from Google Fonts, and checks that it shows exactly the same text as the site. The daily update publishes that file to the artifact, so the artifact always runs the same code as the site.
+
 The fonts in `fonts/` are used under the SIL Open Font License.
