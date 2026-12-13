@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -631,6 +631,20 @@
    "score": 1,
    "text": "says 'we are very close' but expects no deal at the G20 in Miami, as it needs a few more weeks",
    "src": "https://www.aninews.in/news/world/us/8220we-are-very-close8221-rubio-optimistic-on-india-us-trade-deal-says-g20-announcement-not-certain20261210034129/"
+  },
+  {
+   "date": "2026-12-12",
+   "who": "Gor (US Ambassador to India)",
+   "score": 2,
+   "text": "says the trade deal is 'as close as it's ever been' ahead of the G20 summit in Miami",
+   "src": "https://www.aninews.in/news/world/us/close-as-its-ever-been-us-envoy-sergio-gor-on-india-us-trade-deal-says-trump-big-fan-of-pm-modi20261212232517/"
+  },
+  {
+   "date": "2026-12-12",
+   "who": "Trump (US President)",
+   "score": 1,
+   "text": "says the trade deal with India is 'going fine with everybody'",
+   "src": "https://www.aninews.in/news/world/us/trump-says-trade-deal-with-india-going-fine-ahead-of-pm-modi8217s-miami-g20-visit20261212233304/"
   }
  ],
  "keyEvents": [
