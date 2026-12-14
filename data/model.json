@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13",
+ "asOf": "2026-12-14",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -645,6 +645,20 @@
    "score": 1,
    "text": "says the trade deal with India is 'going fine with everybody'",
    "src": "https://www.aninews.in/news/world/us/trump-says-trade-deal-with-india-going-fine-ahead-of-pm-modi8217s-miami-g20-visit20261212233304/"
+  },
+  {
+   "date": "2026-12-13",
+   "who": "Goyal (India's Commerce Minister)",
+   "score": 2,
+   "text": "says 'consensus is on the verge of being reached on almost all issues', with only very small issues left",
+   "src": "https://www.aninews.in/news/world/us/8220consensus-on-verge-of-being-reached-on-almost-all-issues8221-piyush-goyal-on-india-us-trade-deal20261213104645/"
+  },
+  {
+   "date": "2026-12-13",
+   "who": "Kwatra (India's Ambassador to the US)",
+   "score": 1,
+   "text": "says India may be close to concluding the trade agreement, but 'these things are not done until they are fully done'",
+   "src": "https://www.aninews.in/news/world/us/indian-ambassador-to-us-vinay-kwatra-outlines-india8217s-miami-g20-agenda-says-trade-deal-talks-are-close20261213060637/"
   }
  ],
  "keyEvents": [
