@@ -31,7 +31,8 @@ IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 # Stage names, as listed in the method table on the page (STAGE_LADDER in index.html).
 STAGE_LABELS = {10: "Talks launched", 20: "Scope of talks agreed", 30: "Negotiating rounds under way",
                 60: "Framework agreed", 75: "Agreement text almost final",
-                85: "Agreement text finished, in legal review", 95: "Signing date fixed", 100: "Signed"}
+                85: "Agreement text finished, in legal review",
+                90: "Negotiations concluded and announced", 95: "Signing date fixed", 100: "Signed"}
 STAGE_SCORES = set(STAGE_LABELS)
 SEVERITIES = {5, 15, 25, 40}
 SIGNAL_SCORES = {-2, -1, 0, 1, 2}

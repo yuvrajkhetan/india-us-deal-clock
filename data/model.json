@@ -49,6 +49,12 @@
    "score": 85,
    "label": "Agreement text finished, in legal review",
    "src": "https://www.business-standard.com/world-news/first-tranche-of-india-us-deal-close-to-conclusion-says-piyush-goyal-126101501286_1.html"
+  },
+  {
+   "date": "2026-12-14",
+   "score": 90,
+   "label": "Negotiations concluded and announced",
+   "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
   }
  ],
  "blockers": [
@@ -57,7 +63,7 @@
    "short": "Market-access gaps on agriculture, dairy and non-tariff barriers",
    "severity": 15,
    "start": "2025-02-13",
-   "end": null,
+   "end": "2026-12-14",
    "src": "https://www.whitehouse.gov/briefings-statements/2025/02/united-states-india-joint-leaders-statement/"
   },
   {
