@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -705,6 +705,41 @@
    "score": 2,
    "text": "welcomes the successful conclusion of negotiations on the India-US trade agreement and says it will boost exports and create jobs",
    "src": "https://www.aninews.in/news/world/us/us-deal-will-boost-exports-create-jobs-pm-modi20261215050014/"
+  },
+  {
+   "date": "2026-12-15",
+   "who": "Jaishankar (India's External Affairs Minister)",
+   "score": 2,
+   "text": "calls the substantial conclusion of the trade talks 'a momentous day' for India-US ties",
+   "src": "https://www.aninews.in/news/world/us/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors20261215055319/"
+  },
+  {
+   "date": "2026-12-15",
+   "who": "Gor (US Ambassador to India)",
+   "score": 1,
+   "text": "says the trade deal 'is about creating more jobs, identifying opportunities'",
+   "src": "https://www.aninews.in/news/world/us/this-is-about-creating-more-jobs-identifying-opportunities-sergio-gor-on-historic-india-us-trade-deal20261215035057/"
+  },
+  {
+   "date": "2026-12-15",
+   "who": "Goyal (India's Commerce Minister)",
+   "score": 1,
+   "text": "rejects criticism of the trade deal and says the nation is looking towards a bright future",
+   "src": "https://www.aninews.in/news/national/general-news/nation-looking-towards-bright-future-goyal-hits-back-at-india-us-trade-deal-critics20261215081248/"
+  },
+  {
+   "date": "2026-12-15",
+   "who": "Goyal (India's Commerce Minister)",
+   "score": -1,
+   "text": "warns 'we have not heard the last of the 301s', meaning more US trade investigations may follow",
+   "src": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-what-happens-to-the-two-section-301-probes-126121500359_1.html"
+  },
+  {
+   "date": "2026-12-15",
+   "who": "Trump (US President)",
+   "score": 2,
+   "text": "calls the $500 billion trade deal with India 'one of the biggest ever'",
+   "src": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
   }
  ],
  "keyEvents": [
