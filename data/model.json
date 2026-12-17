@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -740,6 +740,13 @@
    "score": 2,
    "text": "calls the $500 billion trade deal with India 'one of the biggest ever'",
    "src": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
+  },
+  {
+   "date": "2026-12-16",
+   "who": "Misri (India's Foreign Secretary)",
+   "score": 0,
+   "text": "says the interim agreement will undergo 'legal scrubbing' in both countries before India's Cabinet approves it and it is formally signed",
+   "src": "https://www.aninews.in/news/world/us/india-us-trade-deal-to-undergo-legal-scrubbing-before-cabinet-nod-formal-signature20261216083020/"
   }
  ],
  "keyEvents": [
