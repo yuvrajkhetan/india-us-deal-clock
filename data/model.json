@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -761,6 +761,20 @@
    "score": 1,
    "text": "says the trade deals with the US, the EU and Canada will give Indian exporters a tariff edge over China",
    "src": "https://www.aninews.in/news/business/trade-deals-with-us-eu-and-canada-to-give-indian-exporters-tariff-edge-over-china-goyal20261218213659/"
+  },
+  {
+   "date": "2026-12-21",
+   "who": "Goyal (India's Commerce Minister)",
+   "score": 1,
+   "text": "tells Parliament that the agreements with the US, the EU and Canada are 'a historic hat-trick in India's economic diplomacy'",
+   "src": "https://www.business-standard.com/economy/news/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal-126122100615_1.html"
+  },
+  {
+   "date": "2026-12-21",
+   "who": "Jaishankar (India's External Affairs Minister)",
+   "score": 1,
+   "text": "tells Parliament that the US agreement 'gives greater predictability and wider access to Indian exports'",
+   "src": "https://www.aninews.in/news/world/asia/eam-jaishankar-highlights-hat-trick-of-ftas-global-south-push-strategic-autonomy-as-new-bharat-deepens-global-footprint20261221170146/"
   }
  ],
  "keyEvents": [
