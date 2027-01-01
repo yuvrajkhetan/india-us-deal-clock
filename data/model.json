@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -775,6 +775,13 @@
    "score": 1,
    "text": "tells Parliament that the US agreement 'gives greater predictability and wider access to Indian exports'",
    "src": "https://www.aninews.in/news/world/asia/eam-jaishankar-highlights-hat-trick-of-ftas-global-south-push-strategic-autonomy-as-new-bharat-deepens-global-footprint20261221170146/"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Goyal (India's Commerce Minister)",
+   "score": 1,
+   "text": "tells visiting US business students that India offers 'immense possibilities', particularly from the substantial conclusion of the US trade talks",
+   "src": "https://www.aninews.in/news/business/piyush-goyal-pitches-indias-business-potential-to-wharton-students-amid-progress-on-india-us-trade-pact20261231183645/"
   }
  ],
  "keyEvents": [
