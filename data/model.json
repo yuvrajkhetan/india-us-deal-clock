@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01",
+ "asOf": "2027-01-02",
  "start": "2025-02-13",
  "midnight": "Formal signing of the first tranche (interim agreement) of the India-US Bilateral Trade Agreement",
  "signed": null,
@@ -782,6 +782,27 @@
    "score": 1,
    "text": "tells visiting US business students that India offers 'immense possibilities', particularly from the substantial conclusion of the US trade talks",
    "src": "https://www.aninews.in/news/business/piyush-goyal-pitches-indias-business-potential-to-wharton-students-amid-progress-on-india-us-trade-pact20261231183645/"
+  },
+  {
+   "date": "2026-12-31",
+   "who": "Office of the US Trade Representative",
+   "score": 1,
+   "text": "lists the 'substantial conclusion' of trade negotiations with India among the US government's trade wins of 2026",
+   "src": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/year-two-trade-wins-president-trump-delivers-historic-trade-deals-and-results-american-farmers"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Goyal (India's Commerce Minister)",
+   "score": 1,
+   "text": "calls India the 'Real King of 2026' after reaching trade deals with the US, Canada and the EU within five days",
+   "src": "https://www.aninews.in/news/business/india-is-real-king-of-2026-as-three-major-trade-deals-announced-in-five-days-says-piyush-goyal20270101123826/"
+  },
+  {
+   "date": "2027-01-01",
+   "who": "Trump (US President)",
+   "score": 1,
+   "text": "says in a New Year message that 'we secured new trade deals with India' and other countries",
+   "src": "https://www.aninews.in/news/world/us/trump-says-america-is-stronger-safer-wealthier-in-new-year-message-highlights-india-us-trade-deal20270102014035/"
   }
  ],
  "keyEvents": [
